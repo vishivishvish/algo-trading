@@ -1,164 +1,99 @@
 # algo-trading
 
-Intraday algorithmic trading system. The seed strategy is a naive momentum
-scalper — buy when price momentum over a short lookback clears a threshold,
-sell on a pullback, repeat many times a day. The goal is for this to evolve
-in complexity over time (better signals, risk management, portfolio-level
-logic, backtesting rigor) toward a long-run target of ~15% XIRR, beating
-index returns.
+A daily Buy / Sell / Hold check on a small watchlist of US stocks. Every signal comes from the same fixed rules, every pick is logged, and every pick is scored against what the stock did the next day, so we can see whether the rules actually work.
 
-Everything — strategy logic, data analysis, backtesting, order placement —
-runs from scripts here. The only thing that happens outside this repo is
-occasionally checking positions/fills in the Alpaca dashboard.
+These are rules-based signals for research, not financial advice. Nothing here places orders.
 
-## Features
+## The watchlist
 
-- **Momentum strategy (v0):** buy when price momentum over a lookback window
-  clears an entry threshold, sell on a pullback ([`momentum.py`](src/algo_trading/strategy/momentum.py))
-- **Paper trading loop:** polls the data feed on an interval, runs the
-  strategy per symbol, submits orders through the broker ([`paper_trading_loop.py`](src/algo_trading/execution/paper_trading_loop.py))
-- **Asset-agnostic broker/data interfaces:** same code path for crypto and
-  US equities; switching asset class is a one-line config change
-- **Per-trade stop-loss:** force-exits a position once the price drops
-  `stop_loss_pct` from entry, independent of the momentum exit signal
-- **Per-symbol max daily loss circuit breaker:** halts trading on a symbol
-  once its cumulative realized loss for the run breaches `max_daily_loss_usd`;
-  other symbols keep trading; no auto-reset, requires a manual restart
-- **Unit tests** for strategy and loop logic (fake broker/data-feed/strategy,
-  no API keys needed)
+Edit [`config/stock_picks.yaml`](config/stock_picks.yaml). Today: SPCX, NVDA, ANT, TSM, GOOGL, META, AAPL, DELL.
 
-## Why Alpaca
+## The rules
 
-- Free Python SDK (`alpaca-py`) built for programmatic trading — no manual
-  UI steps required for data or execution.
-- Free, unlimited **paper trading** environment that mirrors the live API,
-  so the strategy can run for real (fake money) before any capital is at risk.
-- Supports both **US equities** and **crypto** through mostly the same API.
-- Commission-free equities when eventually going live.
+All in [`src/stock_picks/rules.py`](src/stock_picks/rules.py):
 
-**Note on the PDT rule:** US regulations require $25k equity to day-trade a
-stock more than 3x in 5 rolling business days. Since this strategy trades a
-symbol many times a day, `crypto` is the default asset class for now (no PDT
-restriction, market never closes). The broker/data layer is asset-agnostic —
-switching to `us_equity` later is a one-line config change, once ready to
-deal with the capital requirement (or trade a small enough number of times).
+- **Trend:** Up if the close is above both the 50-day and 200-day moving averages, Down if below both, Mixed otherwise. A young listing with no 200-day average uses the 50-day average (plus the IPO price, if known). With no averages at all, the trend is n/a.
+- **SELL:** major negative news; or a Down trend with RSI(14) above 30; or RSI above 75 with the close more than 15% above its 50-day average (stretched).
+- **HOLD:** earnings due within 2 trading days (unless a SELL rule fired first).
+- **BUY:** an Up trend with RSI at or below 70.
+- **HOLD:** everything else.
+- **Confidence:** Low if a key number is missing or the news cuts the other way. High if trend, RSI and news all agree. Medium otherwise.
+- **Hit rate:** a BUY is a hit if the next day closed up, a SELL if it closed down, a HOLD if the move stayed within 1% either way.
 
-## Setup
+RSI uses Wilder's own smoothing ([`src/stock_picks/indicators.py`](src/stock_picks/indicators.py)), from his 1978 book *New Concepts in Technical Trading Systems*.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+## How the daily check runs
+
+A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Tuesday to Saturday at 7:47 AM IST, after each US trading day closes:
+
+1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` (format below), with a source URL and a YES/NO check for each number.
+2. It runs:
+
+   ```bash
+   pip install -r requirements.txt
+   python scripts/daily_check.py --snapshot data/snapshots/YYYY-MM-DD.json --run-time "YYYY-MM-DD HH:MM IST"
+   ```
+
+3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md`, adds one row per ticker to `reports/stock-picks/picks-log.csv`, fills in the previous session's next-day moves, and puts the chat message at the top of `reports/stock-picks/run-log.md`. It prints the same message.
+4. The task commits, pushes and sends that message.
+
+Add `--dry-run` to print the message without writing anything.
+
+## Snapshot format
+
+```json
+{
+  "session_date": "2026-12-18",
+  "next_session_date": "2026-12-21",
+  "market_note": "One line on the day's market.",
+  "tickers": {
+    "NVDA": {
+      "close": 141.22,
+      "day_change_pct": 2.5,
+      "sma50": 174.14,
+      "sma200": 198.93,
+      "rsi14": 46.08,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 118.25,
+      "high_52w": 243.37,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "reason_note": "optional extra words for the reason column",
+      "news": ["One line per news item that mattered."],
+      "sources": [{"item": "close, day %", "url": "https://...", "verified": "YES"}]
+    }
+  },
+  "gaps": ["Anything that could not be found."]
+}
 ```
 
-Get free paper trading API keys from
-https://app.alpaca.markets/paper/dashboard/overview, then:
-
-```bash
-cp .env.example .env
-# edit .env and paste in ALPACA_API_KEY / ALPACA_SECRET_KEY
-```
-
-## Running
-
-```bash
-# single pass (good for testing config/credentials)
-python scripts/run_paper_trading.py --once
-
-# loop forever, polling on the interval set in config/settings.yaml
-python scripts/run_paper_trading.py
-```
-
-Strategy parameters (symbols, lookback, thresholds, position size, poll
-interval) live in [`config/settings.yaml`](config/settings.yaml) — no code
-changes needed to tune them.
-
-**Max daily loss:** each symbol tracks its own cumulative realized P&L for
-the run. Once a symbol's P&L drops to `-risk.max_daily_loss_usd` or worse,
-the loop halts trading on that symbol only (it keeps polling and logging,
-but stops placing orders for it) — other symbols are unaffected. There is
-no automatic reset — restart the process to resume trading.
-
-## Historical sanity check
-
-```bash
-python scripts/historical_sanity_check.py --bars 1000
-```
-
-Pulls recent historical bars from Alpaca and replays the current strategy +
-stop-loss + max-daily-loss rules over them, printing trade count, win/loss
-split, and total realized P&L per symbol. This is a quick gut-check, not a
-real backtester — no slippage/fees, no order queue, and it currently gets
-however many bars Alpaca's free crypto client actually returns (can be less
-than `--bars`).
-
-**Findings (2026-08-22, ~450 1-min bars per symbol):** BTC/USD ‑$0.65 over
-6 trades (2W/4L), ETH/USD ‑$2.10 over 11 trades (2W/9L) — net negative on
-both, no stop-loss or daily-halt triggers fired. The root cause from the
-trade-by-trade log: entries barely clear the 0.3% threshold (buying the top
-of a noise-level blip, not a real trend), while the exit is a *rolling*
-5-bar momentum reading rather than P&L from entry — so it lags a sharp
-reversal, and losers (‑0.14% to ‑0.57%) run bigger than winners (+0.07% to
-+0.17%) before the exit fires. At 1-min crypto resolution, 0.3%/‑0.1% sit
-inside normal price noise, and none of this includes real fees/spread,
-which would make live results worse. Conclusion: the thresholds need
-widening or the signal needs a real trend filter before this is worth
-running with actual capital.
-
-## Daily stock picks
-
-A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Tuesday to
-Saturday at 7:47 AM IST, after each US trading day closes. For each ticker in
-[`config/stock_picks.yaml`](config/stock_picks.yaml) it gathers the last close,
-the 50-day and 200-day moving averages, RSI(14) and the day's news from public
-web sources, then applies fixed, simple rules to give a Buy, Sell or Hold signal.
-
-- One report per day goes in `reports/stock-picks/YYYY-MM-DD.md`.
-- Every signal is also added as a row to
-  [`reports/stock-picks/picks-log.csv`](reports/stock-picks/picks-log.csv), and the
-  next run fills in how the stock actually moved, so the rules' hit rate can be
-  measured over time.
-- These are rules-based signals for research, not financial advice. The task does
-  not place any orders.
+Use `null` for any number that can't be found; never guess. If `closes` holds the daily closes (oldest first), the script works out the 50-day and 200-day averages and RSI(14) itself.
 
 ## Running tests
 
 ```bash
-python -m pytest tests/ -v
+pip install -r requirements.txt
+python -m pytest tests/ -q
 ```
 
 ## Project structure
 
 ```
-config/settings.yaml           strategy + runtime config (asset class, symbols, thresholds, risk limits)
-src/algo_trading/
-  broker/
-    base.py                    abstract Broker interface (asset-agnostic)
-    alpaca_broker.py           Alpaca implementation (paper or live via config)
-  data/
-    base.py                    abstract DataFeed interface (asset-agnostic)
-    alpaca_data.py             Alpaca implementation (equities + crypto)
-  strategy/
-    base.py                    abstract Strategy interface
-    momentum.py                v0 momentum strategy
-  execution/
-    paper_trading_loop.py      polls data -> strategy -> broker, on a timer
-scripts/run_paper_trading.py         entry point wiring config + components together
-scripts/historical_sanity_check.py   one-off replay of strategy rules over historical bars
-tests/                                unit tests (pure logic, no API keys needed)
+config/stock_picks.yaml        the watchlist, plus notes added to some tickers' lines
+src/stock_picks/
+  indicators.py                moving averages and Wilder's RSI
+  rules.py                     the fixed Buy / Sell / Hold rules and confidence
+  scoring.py                   next-day results and hit rates
+  report.py                    the report, CSV rows, run log and chat message
+scripts/daily_check.py         runs one day's snapshot through everything
+data/snapshots/                one JSON file of inputs per US session
+reports/stock-picks/           daily reports, picks-log.csv and run-log.md
+tests/                         unit tests (no network or API keys needed)
 ```
 
-## Roadmap
+## History
 
-This v0 is intentionally naive — a single symbol-agnostic momentum signal
-with fixed thresholds, a fixed-percentage stop-loss per trade, and a
-per-symbol max daily loss circuit breaker as the only risk management.
-Planned directions (not yet built):
-
-- Backtesting engine against historical bars, with realistic slippage/fees
-- Multiple strategies + an allocator/portfolio layer instead of one strategy per symbol
-- Richer risk management: position sizing by volatility, trailing stops
-- Walk-forward parameter tuning instead of hand-set thresholds
-- Transition path from crypto paper trading to funded equity live trading
-
-<!-- readme-grammar-pass: 2026-12-21 -->
+Until Dec 2026 this repo held an intraday momentum scalper on Alpaca paper trading. It was replaced by this daily check on 2026-12-21. The old code is still in the git history.

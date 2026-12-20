@@ -10,3 +10,7 @@ tickers:
   - META   # Meta Platforms (Nasdaq)
   - AAPL   # Apple (Nasdaq)
   - DELL   # Dell Technologies (NYSE)
+
+# Extra lines added to a ticker's line in the daily message.
+notes:
+  ANT: "Note: ANT is Anthropic, the maker of the model writing this, so read that signal with extra care."
