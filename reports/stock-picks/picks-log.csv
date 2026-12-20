@@ -1,1 +1,9 @@
 date,ticker,close_usd,day_change_pct,above_50dma,above_200dma,rsi14,signal,confidence,next_day_change_pct
+2026-12-18,SPCX,154.00,1.04,yes,n/a,62.69,BUY,Low,
+2026-12-18,NVDA,141.22,2.50,no,no,46.08,SELL,Medium,
+2026-12-18,ANT,155.07,12.78,n/a,n/a,77.68,HOLD,Low,
+2026-12-18,TSM,355.06,-0.56,no,no,49.39,SELL,Low,
+2026-12-18,GOOGL,282.49,0.92,no,no,49.41,SELL,Low,
+2026-12-18,META,712.46,1.23,yes,yes,64.84,BUY,Medium,
+2026-12-18,AAPL,337.76,2.75,no,yes,45.36,HOLD,Medium,
+2026-12-18,DELL,354.25,1.28,no,no,51.89,SELL,Medium,
