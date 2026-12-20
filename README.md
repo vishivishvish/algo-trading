@@ -105,6 +105,22 @@ which would make live results worse. Conclusion: the thresholds need
 widening or the signal needs a real trend filter before this is worth
 running with actual capital.
 
+## Daily stock picks
+
+A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Tuesday to
+Saturday at 7:47 AM IST, after each US trading day closes. For each ticker in
+[`config/stock_picks.yaml`](config/stock_picks.yaml) it gathers the last close,
+the 50-day and 200-day moving averages, RSI(14) and the day's news from public
+web sources, then applies fixed, simple rules to give a Buy, Sell or Hold signal.
+
+- One report per day goes in `reports/stock-picks/YYYY-MM-DD.md`.
+- Every signal is also added as a row to
+  [`reports/stock-picks/picks-log.csv`](reports/stock-picks/picks-log.csv), and the
+  next run fills in how the stock actually moved, so the rules' hit rate can be
+  measured over time.
+- These are rules-based signals for research, not financial advice. The task does
+  not place any orders.
+
 ## Running tests
 
 ```bash
