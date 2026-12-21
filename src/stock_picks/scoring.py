@@ -18,13 +18,18 @@ def read_log(path: Path) -> List[Dict[str, str]]:
         return list(csv.DictReader(f))
 
 
-def write_log(path: Path, rows: List[Dict[str, str]]) -> None:
+def fields_for(close_column: str = "close_usd") -> List[str]:
+    return [close_column if f == "close_usd" else f for f in FIELDS]
+
+
+def write_log(path: Path, rows: List[Dict[str, str]], close_column: str = "close_usd") -> None:
+    fields = fields_for(close_column)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
         for r in rows:
-            w.writerow({k: r.get(k, "") for k in FIELDS})
+            w.writerow({k: r.get(k, "") for k in fields})
 
 
 def fill_next_day(rows: List[Dict[str, str]], session_date: str, day_changes: Dict[str, float]) -> int:

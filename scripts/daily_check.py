@@ -2,12 +2,14 @@
 
 Usage:
     python scripts/daily_check.py --snapshot data/snapshots/2026-12-21.json --run-time "2026-12-22 07:47 IST"
+    python scripts/daily_check.py --market india --snapshot data/india-snapshots/2026-12-21.json --run-time "2026-12-22 07:47 IST"
 
 It reads the snapshot (the day's numbers, gathered by the scheduled task),
 applies the fixed rules, scores the previous session's picks, and writes:
-    reports/stock-picks/YYYY-MM-DD.md   the day's report
-    reports/stock-picks/picks-log.csv   one row per ticker per day
-    reports/stock-picks/run-log.md      the chat message, newest first
+    <reports dir>/YYYY-MM-DD.md   the day's report
+    <reports dir>/picks-log.csv   one row per ticker per day
+    <reports dir>/run-log.md      the chat message, newest first
+The reports dir is reports/stock-picks for the US (the default) and reports/india-picks for India.
 Then it prints the chat message.
 """
 
@@ -22,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from stock_picks import indicators, report, scoring  # noqa: E402
+from stock_picks.markets import MARKETS, US, Market  # noqa: E402
 from stock_picks.rules import TickerData, decide  # noqa: E402
 
 REPORTS = ROOT / "reports" / "stock-picks"
@@ -30,7 +33,7 @@ NUMERIC = ("close", "day_change_pct", "sma50", "sma200", "rsi14", "ipo_price")
 
 def load_config(path: Path):
     cfg = yaml.safe_load(path.read_text()) or {}
-    return cfg.get("tickers", []), cfg.get("notes", {}) or {}
+    return cfg.get("tickers", []), cfg.get("notes", {}) or {}, cfg.get("not_listed", {}) or {}
 
 
 def fill_from_closes(info: dict) -> None:
@@ -65,9 +68,9 @@ def to_ticker_data(ticker: str, info: dict) -> TickerData:
     )
 
 
-def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROOT) -> str:
-    reports = root / "reports" / "stock-picks"
-    tickers, notes = load_config(root / "config" / "stock_picks.yaml")
+def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROOT, market: Market = US) -> str:
+    reports = root / market.reports_dir
+    tickers, notes, not_listed = load_config(root / market.config)
     snapshot = json.loads(snapshot_path.read_text())
     snapshot.setdefault("gaps", [])
 
@@ -92,26 +95,27 @@ def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROO
     rates_line = scoring.hit_rate_line(scoring.hit_rates(rows))
 
     rows = [r for r in rows if r["date"] != snapshot["session_date"]]
-    rows += report.csv_rows(snapshot, decisions)
+    rows += report.csv_rows(snapshot, decisions, market.close_column)
 
-    report_rel = f"reports/stock-picks/{snapshot['session_date']}.md"
-    msg = report.message(snapshot, decisions, notes, rates_line, report_rel)
+    report_rel = f"{market.reports_dir}/{snapshot['session_date']}.md"
+    msg = report.message(snapshot, decisions, notes, rates_line, report_rel, market, not_listed)
 
     if write:
         reports.mkdir(parents=True, exist_ok=True)
-        scoring.write_log(log_path, rows)
-        (root / report_rel).write_text(report.report_markdown(snapshot, decisions, notes, rates_line))
-        report.prepend_run_log(reports / "run-log.md", run_time, msg)
+        scoring.write_log(log_path, rows, market.close_column)
+        (root / report_rel).write_text(report.report_markdown(snapshot, decisions, notes, rates_line, market, not_listed))
+        report.prepend_run_log(reports / "run-log.md", run_time, msg, market.run_log_title)
     return msg
 
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--market", choices=sorted(MARKETS), default="us", help="us (default) or india")
     p.add_argument("--snapshot", required=True, type=Path)
     p.add_argument("--run-time", required=True, help='India time of the run, e.g. "2026-12-22 07:47 IST"')
     p.add_argument("--dry-run", action="store_true", help="print the message without writing any files")
     a = p.parse_args()
-    print(run(a.snapshot, a.run_time, write=not a.dry_run))
+    print(run(a.snapshot, a.run_time, write=not a.dry_run, market=MARKETS[a.market]))
 
 
 if __name__ == "__main__":

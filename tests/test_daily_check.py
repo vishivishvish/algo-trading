@@ -69,3 +69,28 @@ def test_missing_ticker_is_a_gap(tmp_path):
     snap.write_text(json.dumps(data))
     msg = daily_check.run(snap, "2026-12-22 07:47 IST", write=False, root=tmp_path)
     assert "BBB has no close in the snapshot" in msg
+
+
+def test_india_market_uses_its_own_files_and_rupees(tmp_path):
+    from stock_picks.markets import INDIA
+
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "india_picks.yaml").write_text(
+        "tickers:\n  - HDFCBANK\nnot_listed:\n  Zepto: not listed yet\n"
+    )
+    snap = tmp_path / "snap.json"
+    snap.write_text(json.dumps({
+        "session_date": "2026-12-21",
+        "next_session_date": "2026-12-22",
+        "tickers": {"HDFCBANK": {"close": 1000.0, "day_change_pct": 0.5, "sma50": 950, "sma200": 900, "rsi14": 60}},
+    }))
+    msg = daily_check.run(snap, "2026-12-22 07:47 IST", root=tmp_path, market=INDIA)
+    reports = tmp_path / "reports" / "india-picks"
+
+    assert msg.startswith("NSE session of 2026-12-21")
+    assert "- HDFCBANK: BUY (High), close \u20b91,000.00 (+0.50%)" in msg
+    assert "- Zepto: no signal, not listed yet." in msg
+    assert (reports / "picks-log.csv").read_text().startswith("date,ticker,close_inr,")
+    assert (reports / "run-log.md").read_text().startswith("# India Picks run log")
+    assert (reports / "2026-12-21.md").exists()
+    assert not (tmp_path / "reports" / "stock-picks").exists()

@@ -1,12 +1,16 @@
 # algo-trading
 
-A daily Buy / Sell / Hold check on a small watchlist of US stocks. Every signal comes from the same fixed rules, every pick is logged, and every pick is scored against what the stock did the next day, so we can see whether the rules actually work.
+A daily Buy / Sell / Hold check on two small watchlists, one of US stocks and one of Indian (NSE) stocks. Every signal comes from the same fixed rules, every pick is logged, and every pick is scored against what the stock did the next day, so we can see whether the rules actually work.
 
 These are rules-based signals for research, not financial advice. Nothing here places orders.
 
 ## The watchlist
 
-Edit [`config/stock_picks.yaml`](config/stock_picks.yaml). Today: SPCX, NVDA, ANT, TSM, GOOGL, META, AAPL, DELL.
+US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). Today: SPCX, NVDA, ANT, TSM, GOOGL, META, AAPL, DELL.
+
+India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). Today: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers). Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
+
+Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
 
 ## The rules
 
@@ -24,18 +28,21 @@ RSI uses Wilder's own smoothing ([`src/stock_picks/indicators.py`](src/stock_pic
 
 ## How the daily check runs
 
-A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Tuesday to Saturday at 7:47 AM IST, after each US trading day closes:
+A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Monday to Saturday at 7:47 AM IST. That is after the US session closes and before the NSE opens, so it covers the last completed session in each market. If a market had no new session since its last report (weekends, holidays, and every Monday run), it logs one line saying so.
 
-1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` (format below), with a source URL and a YES/NO check for each number.
+For each market:
+
+1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number.
 2. It runs:
 
    ```bash
    pip install -r requirements.txt
    python scripts/daily_check.py --snapshot data/snapshots/YYYY-MM-DD.json --run-time "YYYY-MM-DD HH:MM IST"
+   python scripts/daily_check.py --market india --snapshot data/india-snapshots/YYYY-MM-DD.json --run-time "YYYY-MM-DD HH:MM IST"
    ```
 
-3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md`, adds one row per ticker to `reports/stock-picks/picks-log.csv`, fills in the previous session's next-day moves, and puts the chat message at the top of `reports/stock-picks/run-log.md`. It prints the same message.
-4. The task commits, pushes and sends that message.
+3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md` (India: `reports/india-picks/`), adds one row per ticker to that folder's `picks-log.csv`, fills in the previous session's next-day moves, and puts the chat message at the top of that folder's `run-log.md`. It prints the same message.
+4. The task commits, pushes and sends both messages, US first, then India.
 
 Add `--dry-run` to print the message without writing anything.
 
@@ -70,7 +77,7 @@ Add `--dry-run` to print the message without writing anything.
 }
 ```
 
-Use `null` for any number that can't be found; never guess. If `closes` holds the daily closes (oldest first), the script works out the 50-day and 200-day averages and RSI(14) itself.
+India snapshots use the same format, with prices in rupees. Use `null` for any number that can't be found; never guess. If `closes` holds the daily closes (oldest first), the script works out the 50-day and 200-day averages and RSI(14) itself.
 
 ## Running tests
 
@@ -82,15 +89,19 @@ python -m pytest tests/ -q
 ## Project structure
 
 ```
-config/stock_picks.yaml        the watchlist, plus notes added to some tickers' lines
+config/stock_picks.yaml        the US watchlist, plus notes added to some tickers' lines
+config/india_picks.yaml        the India (NSE) watchlist, notes, and companies not listed yet
 src/stock_picks/
   indicators.py                moving averages and Wilder's RSI
   rules.py                     the fixed Buy / Sell / Hold rules and confidence
   scoring.py                   next-day results and hit rates
   report.py                    the report, CSV rows, run log and chat message
+  markets.py                   per-market labels, currency and folders (US, India)
 scripts/daily_check.py         runs one day's snapshot through everything
 data/snapshots/                one JSON file of inputs per US session
-reports/stock-picks/           daily reports, picks-log.csv and run-log.md
+data/india-snapshots/          one JSON file of inputs per NSE session
+reports/stock-picks/           US daily reports, picks-log.csv and run-log.md
+reports/india-picks/           India daily reports, picks-log.csv and run-log.md
 tests/                         unit tests (no network or API keys needed)
 ```
 

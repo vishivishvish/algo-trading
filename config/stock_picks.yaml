@@ -1,6 +1,6 @@
 # Watchlist for the daily Stock Picks check (a scheduled Claude task).
-# Edit this list to change what gets analyzed. US-listed tickers only.
-# The task runs Tuesday to Saturday at 7:47 AM IST, after each US trading day closes.
+# Edit this list to change what gets analyzed. US-listed tickers only (India: config/india_picks.yaml).
+# The task runs Monday to Saturday at 7:47 AM IST and covers the last completed US session.
 tickers:
   - SPCX   # SpaceX (Nasdaq)
   - NVDA   # Nvidia (Nasdaq)
