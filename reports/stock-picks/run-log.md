@@ -2,6 +2,10 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-21 10:19 IST
+
+No new US session since Friday, Dec 18, 2026 (Monday's session has not opened yet), and its report already exists (reports/stock-picks/2026-12-18.md), so no new signals today.
+
 ## Run of 2026-12-21 03:15 IST (test run)
 
 No new US session since Friday, Dec 18, 2026 (weekend), and its report already exists (reports/stock-picks/2026-12-18.md, pushed earlier this morning), so no new signals today.
