@@ -10,7 +10,7 @@ US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). Today: SPCX, NVDA
 
 India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). Today: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers). Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
 
-Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
+Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
 
 ## The rules
 

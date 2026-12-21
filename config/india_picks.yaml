@@ -1,14 +1,14 @@
 # Watchlist for the India section of the daily Stock Picks check (a scheduled Claude task).
 # NSE symbols, prices in rupees. Same fixed Buy / Sell / Hold rules as the US list.
 # The task runs Monday to Saturday at 7:47 AM IST and covers the last completed NSE session.
-tickers:
-  - GROWW       # Groww (Billionbrains Garage Ventures)
-  - PWL         # PhysicsWallah
-  - INDIGO      # IndiGo (InterGlobe Aviation)
-  - HDFCBANK    # HDFC Bank
-  - SWIGGY      # Swiggy
-  - ETERNAL     # Zomato (the listed company was renamed Eternal Ltd in 2025)
-  - KALYANKJIL  # Kalyan Jewellers
+tickers:                     # NSE symbol: company name
+  GROWW: Groww                 # Billionbrains Garage Ventures Ltd
+  PWL: PhysicsWallah
+  INDIGO: IndiGo               # InterGlobe Aviation Ltd
+  HDFCBANK: HDFC Bank
+  SWIGGY: Swiggy
+  ETERNAL: Zomato              # listed company renamed Eternal Ltd in 2025
+  KALYANKJIL: Kalyan Jewellers
 
 # Companies on the list that have no NSE listing yet. They get a line in the message but no signal.
 # Once one lists, move it to "tickers" with its NSE symbol.

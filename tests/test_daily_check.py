@@ -76,7 +76,7 @@ def test_india_market_uses_its_own_files_and_rupees(tmp_path):
 
     (tmp_path / "config").mkdir()
     (tmp_path / "config" / "india_picks.yaml").write_text(
-        "tickers:\n  - HDFCBANK\nnot_listed:\n  Zepto: not listed yet\n"
+        "tickers:\n  HDFCBANK: HDFC Bank\nnot_listed:\n  Zepto: not listed yet\n"
     )
     snap = tmp_path / "snap.json"
     snap.write_text(json.dumps({
@@ -88,7 +88,7 @@ def test_india_market_uses_its_own_files_and_rupees(tmp_path):
     reports = tmp_path / "reports" / "india-picks"
 
     assert msg.startswith("NSE session of 2026-12-21")
-    assert "- HDFCBANK: BUY (High), close \u20b91,000.00 (+0.50%)" in msg
+    assert "- HDFCBANK (HDFC Bank): BUY (High), close \u20b91,000.00 (+0.50%)" in msg
     assert "- Zepto: no signal, not listed yet." in msg
     assert (reports / "picks-log.csv").read_text().startswith("date,ticker,close_inr,")
     assert (reports / "run-log.md").read_text().startswith("# India Picks run log")

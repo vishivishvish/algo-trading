@@ -32,8 +32,17 @@ NUMERIC = ("close", "day_change_pct", "sma50", "sma200", "rsi14", "ipo_price")
 
 
 def load_config(path: Path):
+    """Returns (tickers, names, notes, not_listed).
+
+    "tickers" may be a list of symbols, or a mapping of symbol to company name
+    (e.g. GROWW: Groww). Names, when given, are shown next to each symbol."""
     cfg = yaml.safe_load(path.read_text()) or {}
-    return cfg.get("tickers", []), cfg.get("notes", {}) or {}, cfg.get("not_listed", {}) or {}
+    raw = cfg.get("tickers", []) or []
+    if isinstance(raw, dict):
+        tickers, names = list(raw), {t: n for t, n in raw.items() if n}
+    else:
+        tickers, names = list(raw), {}
+    return tickers, names, cfg.get("notes", {}) or {}, cfg.get("not_listed", {}) or {}
 
 
 def fill_from_closes(info: dict) -> None:
@@ -70,7 +79,7 @@ def to_ticker_data(ticker: str, info: dict) -> TickerData:
 
 def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROOT, market: Market = US) -> str:
     reports = root / market.reports_dir
-    tickers, notes, not_listed = load_config(root / market.config)
+    tickers, names, notes, not_listed = load_config(root / market.config)
     snapshot = json.loads(snapshot_path.read_text())
     snapshot.setdefault("gaps", [])
 
@@ -98,12 +107,12 @@ def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROO
     rows += report.csv_rows(snapshot, decisions, market.close_column)
 
     report_rel = f"{market.reports_dir}/{snapshot['session_date']}.md"
-    msg = report.message(snapshot, decisions, notes, rates_line, report_rel, market, not_listed)
+    msg = report.message(snapshot, decisions, notes, rates_line, report_rel, market, not_listed, names)
 
     if write:
         reports.mkdir(parents=True, exist_ok=True)
         scoring.write_log(log_path, rows, market.close_column)
-        (root / report_rel).write_text(report.report_markdown(snapshot, decisions, notes, rates_line, market, not_listed))
+        (root / report_rel).write_text(report.report_markdown(snapshot, decisions, notes, rates_line, market, not_listed, names))
         report.prepend_run_log(reports / "run-log.md", run_time, msg, market.run_log_title)
     return msg
 

@@ -1,15 +1,15 @@
 # Watchlist for the daily Stock Picks check (a scheduled Claude task).
 # Edit this list to change what gets analyzed. US-listed tickers only (India: config/india_picks.yaml).
 # The task runs Monday to Saturday at 7:47 AM IST and covers the last completed US session.
-tickers:
-  - SPCX   # SpaceX (Nasdaq)
-  - NVDA   # Nvidia (Nasdaq)
-  - ANT    # Anthropic (Nasdaq)
-  - TSM    # TSMC (NYSE, ADR)
-  - GOOGL  # Alphabet / Google (Nasdaq, Class A)
-  - META   # Meta Platforms (Nasdaq)
-  - AAPL   # Apple (Nasdaq)
-  - DELL   # Dell Technologies (NYSE)
+tickers:                     # symbol: company name
+  SPCX: SpaceX                 # Nasdaq
+  NVDA: Nvidia                 # Nasdaq
+  ANT: Anthropic               # Nasdaq
+  TSM: TSMC                    # NYSE, ADR
+  GOOGL: Alphabet              # Nasdaq, Class A
+  META: Meta                   # Nasdaq
+  AAPL: Apple                  # Nasdaq
+  DELL: Dell                   # NYSE
 
 # Extra lines added to a ticker's line in the daily message.
 notes:

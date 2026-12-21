@@ -27,8 +27,13 @@ def reason_line(d: Decision, info: Dict) -> str:
     return f"{text}; {note}" if note else text
 
 
+def _label(ticker: str, names: Dict[str, str]) -> str:
+    name = (names or {}).get(ticker)
+    return f"{ticker} ({name})" if name else ticker
+
+
 def message(snapshot: Dict, decisions: List[Decision], notes: Dict[str, str], rates_line: str, report_path: str,
-            market: Market = US, not_listed: Dict[str, str] = None) -> str:
+            market: Market = US, not_listed: Dict[str, str] = None, names: Dict[str, str] = None) -> str:
     cur = market.currency
     lines = [f"{market.session_label} of {snapshot['session_date']} (signals for {snapshot.get('next_session_date', 'the next session')})."]
     if snapshot.get("market_note"):
@@ -37,7 +42,7 @@ def message(snapshot: Dict, decisions: List[Decision], notes: Dict[str, str], ra
     for d in decisions:
         info = snapshot["tickers"][d.ticker]
         line = (
-            f"- {d.ticker}: {d.signal} ({d.confidence}), close {_money(info.get('close'), cur)} "
+            f"- {_label(d.ticker, names)}: {d.signal} ({d.confidence}), close {_money(info.get('close'), cur)} "
             f"({_pct(info.get('day_change_pct'))}), {reason_line(d, info)}."
         )
         if d.ticker in notes:
@@ -56,7 +61,7 @@ def message(snapshot: Dict, decisions: List[Decision], notes: Dict[str, str], ra
 
 
 def report_markdown(snapshot: Dict, decisions: List[Decision], notes: Dict[str, str], rates_line: str,
-                    market: Market = US, not_listed: Dict[str, str] = None) -> str:
+                    market: Market = US, not_listed: Dict[str, str] = None, names: Dict[str, str] = None) -> str:
     cur = market.currency
     title = "Stock Picks" if market is US else "India Picks"
     out = [f"# {title}: {market.session_label} of {snapshot['session_date']}", ""]
@@ -72,7 +77,7 @@ def report_markdown(snapshot: Dict, decisions: List[Decision], notes: Dict[str, 
         i = snapshot["tickers"][d.ticker]
         trend = d.trend if d.trend != NA else "n/a (too new)"
         out.append(
-            f"| {d.ticker} | {_money(i.get('close'), cur)} | {_pct(i.get('day_change_pct'))} | {_money(i.get('sma50'), cur)} | "
+            f"| {_label(d.ticker, names)} | {_money(i.get('close'), cur)} | {_pct(i.get('day_change_pct'))} | {_money(i.get('sma50'), cur)} | "
             f"{_money(i.get('sma200'), cur)} | {trend} | {_num(i.get('rsi14'))} | {d.signal} | {d.confidence} | {reason_line(d, i)} |"
         )
     if notes:
