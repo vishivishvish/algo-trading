@@ -1,0 +1,2736 @@
+{
+ "session_date": "2026-12-18",
+ "next_session_date": "2026-12-21",
+ "market_note": "Stocks rallied on a big options expiry day: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%. Full 135-name watchlist, run manually on Dec 21.",
+ "tickers": {
+  "NVDA": {
+   "close": 141.22,
+   "day_change_pct": 2.5,
+   "sma50": 174.14,
+   "sma200": 198.93,
+   "rsi14": 46.08,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "TSLA": {
+   "close": 393.33,
+   "day_change_pct": 4.6,
+   "sma50": 381.61,
+   "sma200": 379.07,
+   "rsi14": 55.33,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/tsla/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "TSM": {
+   "close": 355.06,
+   "day_change_pct": -0.56,
+   "sma50": 383.4,
+   "sma200": 401.85,
+   "rsi14": 49.39,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": true,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "November revenue up 63.5% cuts the other way"
+  },
+  "GOOGL": {
+   "close": 282.49,
+   "day_change_pct": 0.92,
+   "sma50": 297.49,
+   "sma200": 334.19,
+   "rsi14": 49.41,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": true,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/googl/statistics/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the Gemini Helium launch helped a rebound"
+  },
+  "META": {
+   "close": 712.46,
+   "day_change_pct": 1.23,
+   "sma50": 649.7,
+   "sma200": 628.06,
+   "rsi14": 64.84,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/meta/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AAPL": {
+   "close": 337.76,
+   "day_change_pct": 2.75,
+   "sma50": 345.49,
+   "sma200": 310.65,
+   "rsi14": 45.36,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/aapl/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "DELL": {
+   "close": 354.25,
+   "day_change_pct": 1.28,
+   "sma50": 385.56,
+   "sma200": 367.58,
+   "rsi14": 51.89,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/dell/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "NFLX": {
+   "close": 61.53,
+   "day_change_pct": 1.74,
+   "sma50": 62.9,
+   "sma200": 77.63,
+   "rsi14": 52.41,
+   "ipo_price": null,
+   "next_earnings": "Jan 21, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/nflx/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "WMT": {
+   "close": 121.78,
+   "day_change_pct": 1.38,
+   "sma50": 123.73,
+   "sma200": 118.85,
+   "rsi14": 42.44,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/wmt/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AMZN": {
+   "close": 264.38,
+   "day_change_pct": 1.91,
+   "sma50": 256.59,
+   "sma200": 249.71,
+   "rsi14": 57.08,
+   "ipo_price": null,
+   "next_earnings": "Feb 4, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/amzn/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "DUOL": {
+   "close": 176.68,
+   "day_change_pct": 2.61,
+   "sma50": 152.32,
+   "sma200": 129.72,
+   "rsi14": 63.4,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/duol/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ORCL": {
+   "close": 120.46,
+   "day_change_pct": 0.37,
+   "sma50": 118.37,
+   "sma200": 148.74,
+   "rsi14": 59.31,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/orcl/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SPOT": {
+   "close": 598.79,
+   "day_change_pct": 2.86,
+   "sma50": 591.57,
+   "sma200": 518.75,
+   "rsi14": 45.58,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/spot/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ANT": {
+   "close": 155.07,
+   "day_change_pct": 12.78,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": 77.68,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ant/statistics/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "joins the Nasdaq-100 on Monday"
+  },
+  "JPM": {
+   "close": 304.23,
+   "day_change_pct": 1.11,
+   "sma50": 326.47,
+   "sma200": 325.7,
+   "rsi14": 40.76,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/jpm/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SNOW": {
+   "close": 294.88,
+   "day_change_pct": 3.45,
+   "sma50": 299.14,
+   "sma200": 256.14,
+   "rsi14": 53.23,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/snow/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CRM": {
+   "close": 157.66,
+   "day_change_pct": -0.99,
+   "sma50": 207.74,
+   "sma200": 196.63,
+   "rsi14": 23.85,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/crm/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HOOD": {
+   "close": 73.14,
+   "day_change_pct": 0.98,
+   "sma50": 81.2,
+   "sma200": 90.17,
+   "rsi14": 50.25,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hood/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "TMUS": {
+   "close": 164.96,
+   "day_change_pct": 5.42,
+   "sma50": 161.0,
+   "sma200": 180.36,
+   "rsi14": 52.91,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/tmus/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "RDDT": {
+   "close": 107.84,
+   "day_change_pct": 7.27,
+   "sma50": 111.83,
+   "sma200": 147.24,
+   "rsi14": 60.32,
+   "ipo_price": null,
+   "next_earnings": "Feb 4, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/rddt/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ACN": {
+   "close": 222.15,
+   "day_change_pct": 3.82,
+   "sma50": 239.51,
+   "sma200": 191.73,
+   "rsi14": 42.15,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/acn/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AZN": {
+   "close": 173.3,
+   "day_change_pct": -1.37,
+   "sma50": 178.24,
+   "sma200": 178.06,
+   "rsi14": 37.94,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/azn/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SBUX": {
+   "close": 104.88,
+   "day_change_pct": 2.04,
+   "sma50": 104.23,
+   "sma200": 101.68,
+   "rsi14": 48.59,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/sbux/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BRK.B": {
+   "close": 576.17,
+   "day_change_pct": 1.69,
+   "sma50": 561.43,
+   "sma200": 509.64,
+   "rsi14": 56.82,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/brk.b/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AMD": {
+   "close": 512.84,
+   "day_change_pct": 1.12,
+   "sma50": 494.03,
+   "sma200": 452.35,
+   "rsi14": 57.64,
+   "ipo_price": null,
+   "next_earnings": "Feb 2, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/amd/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BLK": {
+   "close": 1106.31,
+   "day_change_pct": 1.21,
+   "sma50": 1143.16,
+   "sma200": 1074.0,
+   "rsi14": 44.83,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/blk/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "NWG": {
+   "close": 14.67,
+   "day_change_pct": 0.27,
+   "sma50": 15.93,
+   "sma200": 16.74,
+   "rsi14": 38.74,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/nwg/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "UBER": {
+   "close": 59.83,
+   "day_change_pct": 1.53,
+   "sma50": 66.34,
+   "sma200": 71.4,
+   "rsi14": 35.17,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/uber/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SPCX": {
+   "close": 154.0,
+   "day_change_pct": 1.04,
+   "sma50": 142.03,
+   "sma200": null,
+   "rsi14": 62.69,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": true,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/spcx/statistics/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "named in the state AI-safety lawsuit"
+  },
+  "COST": {
+   "close": 1041.02,
+   "day_change_pct": 2.09,
+   "sma50": 1045.84,
+   "sma200": 986.0,
+   "rsi14": 44.72,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cost/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "WFC": {
+   "close": 78.4,
+   "day_change_pct": 1.88,
+   "sma50": 81.74,
+   "sma200": 82.44,
+   "rsi14": 46.81,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/wfc/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "GS": {
+   "close": 822.92,
+   "day_change_pct": 1.03,
+   "sma50": 861.01,
+   "sma200": 945.19,
+   "rsi14": 48.57,
+   "ipo_price": null,
+   "next_earnings": "Jan 19, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/gs/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BCS": {
+   "close": 20.5,
+   "day_change_pct": 0.34,
+   "sma50": 21.97,
+   "sma200": 24.17,
+   "rsi14": 40.4,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/bcs/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BABA": {
+   "close": 83.64,
+   "day_change_pct": 0.07,
+   "sma50": 95.43,
+   "sma200": 114.6,
+   "rsi14": 37.51,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/baba/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "INTC": {
+   "close": 58.8,
+   "day_change_pct": 0.36,
+   "sma50": 68.4,
+   "sma200": 88.57,
+   "rsi14": 48.68,
+   "ipo_price": null,
+   "next_earnings": "Jan 21, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/intc/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "U": {
+   "close": 49.94,
+   "day_change_pct": 5.43,
+   "sma50": 46.81,
+   "sma200": 35.35,
+   "rsi14": 51.97,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/u/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "LLY": {
+   "close": 1315.0,
+   "day_change_pct": -0.75,
+   "sma50": 1350.79,
+   "sma200": 1151.47,
+   "rsi14": 38.0,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/lly/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "QBTS": {
+   "close": 10.42,
+   "day_change_pct": 11.8,
+   "sma50": 10.08,
+   "sma200": 17.2,
+   "rsi14": 57.08,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/qbts/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "XAIX": {
+   "close": 49.63,
+   "day_change_pct": 1.14,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/xaix/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "PLTR": {
+   "close": 204.26,
+   "day_change_pct": 4.86,
+   "sma50": 180.56,
+   "sma200": 157.86,
+   "rsi14": 67.6,
+   "ipo_price": null,
+   "next_earnings": "Feb 1, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pltr/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SAP": {
+   "close": 199.82,
+   "day_change_pct": 1.93,
+   "sma50": 219.03,
+   "sma200": 192.47,
+   "rsi14": 41.18,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/sap/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HD": {
+   "close": 332.2,
+   "day_change_pct": 0.63,
+   "sma50": 335.4,
+   "sma200": 328.62,
+   "rsi14": 40.75,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hd/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MA": {
+   "close": 654.8,
+   "day_change_pct": 1.4,
+   "sma50": 643.27,
+   "sma200": 557.33,
+   "rsi14": 51.32,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ma/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MS": {
+   "close": 168.21,
+   "day_change_pct": 0.24,
+   "sma50": 178.21,
+   "sma200": 194.04,
+   "rsi14": 45.93,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ms/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CSCO": {
+   "close": 130.97,
+   "day_change_pct": 4.59,
+   "sma50": 106.38,
+   "sma200": 105.57,
+   "rsi14": 76.06,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/csco/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "FOXA": {
+   "close": 68.42,
+   "day_change_pct": -0.09,
+   "sma50": 66.51,
+   "sma200": 62.82,
+   "rsi14": 52.18,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/foxa/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "KO": {
+   "close": 93.38,
+   "day_change_pct": 0.64,
+   "sma50": 94.77,
+   "sma200": 85.39,
+   "rsi14": 42.47,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ko/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "QQQ": {
+   "close": 677.9,
+   "day_change_pct": 1.57,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/qqq/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "ARKX": {
+   "close": 29.33,
+   "day_change_pct": 2.84,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/arkx/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "MCD": {
+   "close": 282.6,
+   "day_change_pct": 1.04,
+   "sma50": 267.94,
+   "sma200": 275.65,
+   "rsi14": 56.81,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/mcd/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "NOW": {
+   "close": 79.49,
+   "day_change_pct": 0.44,
+   "sma50": 107.98,
+   "sma200": 111.16,
+   "rsi14": 33.34,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/now/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "NVS": {
+   "close": 148.82,
+   "day_change_pct": -0.59,
+   "sma50": 154.5,
+   "sma200": 151.64,
+   "rsi14": 39.94,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/nvs/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ASML": {
+   "close": 1434.43,
+   "day_change_pct": 2.74,
+   "sma50": 1467.26,
+   "sma200": 1591.19,
+   "rsi14": 55.69,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/asml/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HSBC": {
+   "close": 75.99,
+   "day_change_pct": 0.36,
+   "sma50": 85.99,
+   "sma200": 92.72,
+   "rsi14": 31.18,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hsbc/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "GLW": {
+   "close": 111.62,
+   "day_change_pct": -0.33,
+   "sma50": 117.53,
+   "sma200": 153.41,
+   "rsi14": 51.1,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/glw/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CART": {
+   "close": 56.33,
+   "day_change_pct": 0.09,
+   "sma50": 56.02,
+   "sma200": 46.81,
+   "rsi14": 48.49,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cart/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "RKLB": {
+   "close": 59.93,
+   "day_change_pct": 5.6,
+   "sma50": 55.76,
+   "sma200": 76.2,
+   "rsi14": 55.92,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/rklb/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SPY": {
+   "close": 727.39,
+   "day_change_pct": 1.48,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/spy/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "VOO": {
+   "close": 670.7,
+   "day_change_pct": 1.48,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/voo/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "RY": {
+   "close": 178.78,
+   "day_change_pct": 0.06,
+   "sma50": 193.92,
+   "sma200": 192.96,
+   "rsi14": 33.53,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ry/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "XOM": {
+   "close": 154.31,
+   "day_change_pct": 2.78,
+   "sma50": 167.21,
+   "sma200": 157.53,
+   "rsi14": 41.9,
+   "ipo_price": null,
+   "next_earnings": "Jan 29, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/xom/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BAC": {
+   "close": 46.56,
+   "day_change_pct": 0.98,
+   "sma50": 49.24,
+   "sma200": 54.2,
+   "rsi14": 43.92,
+   "ipo_price": null,
+   "next_earnings": "Jan 15, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/bac/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "C": {
+   "close": 110.44,
+   "day_change_pct": 2.0,
+   "sma50": 118.63,
+   "sma200": 126.78,
+   "rsi14": 42.73,
+   "ipo_price": null,
+   "next_earnings": "Jan 14, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/c/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "V": {
+   "close": 428.21,
+   "day_change_pct": 1.08,
+   "sma50": 417.15,
+   "sma200": 359.35,
+   "rsi14": 54.33,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/v/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "Z": {
+   "close": 26.95,
+   "day_change_pct": -1.01,
+   "sma50": 29.81,
+   "sma200": 34.67,
+   "rsi14": 39.45,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/z/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CCJ": {
+   "close": 67.8,
+   "day_change_pct": -0.03,
+   "sma50": 71.56,
+   "sma200": 95.28,
+   "rsi14": 51.94,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ccj/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "FTEC": {
+   "close": 259.87,
+   "day_change_pct": 1.85,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/ftec/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "JNJ": {
+   "close": 254.11,
+   "day_change_pct": 0.47,
+   "sma50": 267.32,
+   "sma200": 252.8,
+   "rsi14": 35.81,
+   "ipo_price": null,
+   "next_earnings": "Jan 26, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/jnj/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MU": {
+   "close": 806.37,
+   "day_change_pct": -6.22,
+   "sma50": 791.85,
+   "sma200": 802.42,
+   "rsi14": 54.7,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/mu/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "DB": {
+   "close": 31.18,
+   "day_change_pct": -0.32,
+   "sma50": 33.35,
+   "sma200": 34.1,
+   "rsi14": 39.94,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/db/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SONY": {
+   "close": 25.47,
+   "day_change_pct": 1.8,
+   "sma50": 26.07,
+   "sma200": 22.98,
+   "rsi14": 43.94,
+   "ipo_price": null,
+   "next_earnings": "Feb 4, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/sony/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MAR": {
+   "close": 402.97,
+   "day_change_pct": 1.19,
+   "sma50": 408.76,
+   "sma200": 370.37,
+   "rsi14": 42.33,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/mar/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PANW": {
+   "close": 487.45,
+   "day_change_pct": 4.61,
+   "sma50": 381.98,
+   "sma200": 307.11,
+   "rsi14": 69.96,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/panw/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MRK": {
+   "close": 136.02,
+   "day_change_pct": -1.36,
+   "sma50": 143.11,
+   "sma200": 131.06,
+   "rsi14": 40.9,
+   "ipo_price": null,
+   "next_earnings": "Feb 2, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/mrk/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "LCTU": {
+   "close": 77.97,
+   "day_change_pct": 1.46,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/lctu/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "ABNB": {
+   "close": 184.37,
+   "day_change_pct": 1.05,
+   "sma50": 177.37,
+   "sma200": 155.63,
+   "rsi14": 53.76,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/abnb/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MANU": {
+   "close": 22.46,
+   "day_change_pct": -0.97,
+   "sma50": 21.68,
+   "sma200": 20.7,
+   "rsi14": 51.68,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/manu/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MSFT": {
+   "close": 452.15,
+   "day_change_pct": 2.95,
+   "sma50": 501.83,
+   "sma200": 449.39,
+   "rsi14": 43.16,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/msft/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SHEL": {
+   "close": 93.62,
+   "day_change_pct": 1.38,
+   "sma50": 99.4,
+   "sma200": 91.51,
+   "rsi14": 43.85,
+   "ipo_price": null,
+   "next_earnings": "Feb 4, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/shel/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CIFR": {
+   "close": 7.84,
+   "day_change_pct": 5.38,
+   "sma50": 7.54,
+   "sma200": 16.1,
+   "rsi14": 55.99,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cifr/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "VCX": {
+   "close": 18.78,
+   "day_change_pct": 3.76,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/stocks/vcx/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "RGTI": {
+   "close": 13.21,
+   "day_change_pct": 17.42,
+   "sma50": 10.79,
+   "sma200": 15.71,
+   "rsi14": 64.21,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/rgti/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HLT": {
+   "close": 350.59,
+   "day_change_pct": 0.02,
+   "sma50": 360.46,
+   "sma200": 330.99,
+   "rsi14": 36.89,
+   "ipo_price": null,
+   "next_earnings": "Feb 10, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hlt/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "KTOS": {
+   "close": 33.49,
+   "day_change_pct": 2.76,
+   "sma50": 35.09,
+   "sma200": 52.69,
+   "rsi14": 52.88,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ktos/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AMJB": {
+   "close": 33.37,
+   "day_change_pct": 2.14,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/amjb/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "SHOP": {
+   "close": 165.71,
+   "day_change_pct": -0.55,
+   "sma50": 154.76,
+   "sma200": 133.29,
+   "rsi14": 61.99,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/shop/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "TM": {
+   "close": 206.25,
+   "day_change_pct": 1.92,
+   "sma50": 204.93,
+   "sma200": 194.55,
+   "rsi14": 46.99,
+   "ipo_price": null,
+   "next_earnings": "Feb 5, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/tm/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "IBM": {
+   "close": 276.58,
+   "day_change_pct": 2.13,
+   "sma50": 250.21,
+   "sma200": 245.55,
+   "rsi14": 62.18,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ibm/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ORLY": {
+   "close": 86.23,
+   "day_change_pct": -1.0,
+   "sma50": 90.55,
+   "sma200": 89.83,
+   "rsi14": 36.18,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/orly/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "GM": {
+   "close": 85.1,
+   "day_change_pct": 2.08,
+   "sma50": 83.61,
+   "sma200": 81.12,
+   "rsi14": 53.97,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/gm/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "MSI": {
+   "close": 558.38,
+   "day_change_pct": 0.98,
+   "sma50": 514.33,
+   "sma200": 456.96,
+   "rsi14": 63.42,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/msi/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ABBV": {
+   "close": 285.17,
+   "day_change_pct": 0.1,
+   "sma50": 288.2,
+   "sma200": 248.21,
+   "rsi14": 46.4,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/abbv/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "DASH": {
+   "close": 171.67,
+   "day_change_pct": 1.02,
+   "sma50": 176.09,
+   "sma200": 180.07,
+   "rsi14": 49.84,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/dash/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CAT": {
+   "close": 571.11,
+   "day_change_pct": 0.26,
+   "sma50": 617.42,
+   "sma200": 785.95,
+   "rsi14": 48.91,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cat/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "COUR": {
+   "close": 3.77,
+   "day_change_pct": 0.53,
+   "sma50": 4.08,
+   "sma200": 5.27,
+   "rsi14": 47.4,
+   "ipo_price": null,
+   "next_earnings": "Feb 4, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cour/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CMG": {
+   "close": 35.73,
+   "day_change_pct": 3.3,
+   "sma50": 34.43,
+   "sma200": 33.76,
+   "rsi14": 46.05,
+   "ipo_price": null,
+   "next_earnings": "Feb 2, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cmg/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "GPRO": {
+   "close": 0.4593,
+   "day_change_pct": -0.3,
+   "sma50": 0.76,
+   "sma200": 0.91,
+   "rsi14": 29.72,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/gpro/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "JOBY": {
+   "close": 3.78,
+   "day_change_pct": 12.5,
+   "sma50": 4.47,
+   "sma200": 7.45,
+   "rsi14": 45.27,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/joby/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "QCOM": {
+   "close": 168.85,
+   "day_change_pct": 0.5,
+   "sma50": 168.19,
+   "sma200": 172.58,
+   "rsi14": 53.96,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/qcom/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PEP": {
+   "close": 139.37,
+   "day_change_pct": 2.13,
+   "sma50": 137.83,
+   "sma200": 142.67,
+   "rsi14": 52.34,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pep/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PATH": {
+   "close": 9.12,
+   "day_change_pct": 1.45,
+   "sma50": 12.2,
+   "sma200": 12.25,
+   "rsi14": 27.14,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/path/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PFE": {
+   "close": 25.79,
+   "day_change_pct": -0.85,
+   "sma50": 28.77,
+   "sma200": 27.09,
+   "rsi14": 30.29,
+   "ipo_price": null,
+   "next_earnings": "Feb 2, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pfe/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "TMO": {
+   "close": 712.39,
+   "day_change_pct": 0.05,
+   "sma50": 690.61,
+   "sma200": 574.81,
+   "rsi14": 57.28,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/tmo/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PYPL": {
+   "close": 55.37,
+   "day_change_pct": 2.08,
+   "sma50": 57.09,
+   "sma200": 51.67,
+   "rsi14": 46.18,
+   "ipo_price": null,
+   "next_earnings": "Feb 2, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pypl/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "IVV": {
+   "close": 729.86,
+   "day_change_pct": 1.47,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/ivv/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "PG": {
+   "close": 174.28,
+   "day_change_pct": 1.38,
+   "sma50": 167.0,
+   "sma200": 151.49,
+   "rsi14": 58.89,
+   "ipo_price": null,
+   "next_earnings": "Jan 22, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pg/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "DIS": {
+   "close": 129.12,
+   "day_change_pct": 2.18,
+   "sma50": 119.82,
+   "sma200": 106.31,
+   "rsi14": 57.74,
+   "ipo_price": null,
+   "next_earnings": "Feb 1, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/dis/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SOXX": {
+   "close": 148.74,
+   "day_change_pct": -0.03,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/soxx/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "T": {
+   "close": 23.62,
+   "day_change_pct": 3.78,
+   "sma50": 22.33,
+   "sma200": 24.27,
+   "rsi14": 64.4,
+   "ipo_price": null,
+   "next_earnings": "Jan 27, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/t/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "INTU": {
+   "close": 277.76,
+   "day_change_pct": 1.36,
+   "sma50": 309.8,
+   "sma200": 334.77,
+   "rsi14": 41.91,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/intu/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "PINS": {
+   "close": 19.77,
+   "day_change_pct": -0.3,
+   "sma50": 20.21,
+   "sma200": 20.56,
+   "rsi14": 49.53,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/pins/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SNDK": {
+   "close": 92.32,
+   "day_change_pct": -4.38,
+   "sma50": 121.19,
+   "sma200": 161.95,
+   "rsi14": 45.13,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/sndk/statistics/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "8-for-1 split on Nov 20, so check the averages are split-adjusted"
+  },
+  "NVO": {
+   "close": 38.49,
+   "day_change_pct": -4.28,
+   "sma50": 39.98,
+   "sma200": 42.57,
+   "rsi14": 39.53,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/nvo/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "RACE": {
+   "close": 395.89,
+   "day_change_pct": 2.13,
+   "sma50": 402.07,
+   "sma200": 377.93,
+   "rsi14": 46.94,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/race/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "VGT": {
+   "close": 109.06,
+   "day_change_pct": 1.84,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/vgt/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "H": {
+   "close": 184.67,
+   "day_change_pct": -0.16,
+   "sma50": 182.93,
+   "sma200": 173.98,
+   "rsi14": 46.94,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/h/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "COIN": {
+   "close": 93.67,
+   "day_change_pct": 0.86,
+   "sma50": 130.54,
+   "sma200": 165.58,
+   "rsi14": 38.37,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/coin/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BIDU": {
+   "close": 62.15,
+   "day_change_pct": 0.4,
+   "sma50": 72.54,
+   "sma200": 102.05,
+   "rsi14": 38.6,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/bidu/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "WDAY": {
+   "close": 164.01,
+   "day_change_pct": 0.94,
+   "sma50": 185.43,
+   "sma200": 159.08,
+   "rsi14": 37.07,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/wday/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "BOTZ": {
+   "close": 31.06,
+   "day_change_pct": 0.32,
+   "sma50": null,
+   "sma200": null,
+   "rsi14": null,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %",
+     "url": "https://stockanalysis.com/etf/botz/",
+     "verified": "YES"
+    }
+   ],
+   "reason_note": "the page shows no moving averages or RSI for this fund"
+  },
+  "HON": {
+   "close": 227.5,
+   "day_change_pct": 2.89,
+   "sma50": 221.8,
+   "sma200": 310.63,
+   "rsi14": 52.59,
+   "ipo_price": null,
+   "next_earnings": "Jan 28, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hon/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AON": {
+   "close": 320.01,
+   "day_change_pct": 1.11,
+   "sma50": 321.34,
+   "sma200": 325.84,
+   "rsi14": 43.31,
+   "ipo_price": null,
+   "next_earnings": "Jan 29, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/aon/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SOUN": {
+   "close": 2.72,
+   "day_change_pct": 4.21,
+   "sma50": 3.62,
+   "sma200": 6.23,
+   "rsi14": 41.24,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/soun/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "LYFT": {
+   "close": 14.92,
+   "day_change_pct": 2.44,
+   "sma50": 16.55,
+   "sma200": 15.26,
+   "rsi14": 40.49,
+   "ipo_price": null,
+   "next_earnings": "Feb 9, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/lyft/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HONA": {
+   "close": 171.37,
+   "day_change_pct": 1.41,
+   "sma50": 162.53,
+   "sma200": null,
+   "rsi14": 57.76,
+   "ipo_price": null,
+   "next_earnings": "Feb 5, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hona/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "SNAP": {
+   "close": 5.56,
+   "day_change_pct": -0.36,
+   "sma50": 5.59,
+   "sma200": 5.33,
+   "rsi14": 53.99,
+   "ipo_price": null,
+   "next_earnings": "Feb 3, 2027",
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/snap/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "UL": {
+   "close": 63.89,
+   "day_change_pct": -0.23,
+   "sma50": 65.35,
+   "sma200": 61.82,
+   "rsi14": 41.86,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/ul/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "AGLT": {
+   "close": 13.49,
+   "day_change_pct": 5.97,
+   "sma50": 9.33,
+   "sma200": 11.48,
+   "rsi14": 72.9,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/aglt/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "QUBT": {
+   "close": 6.18,
+   "day_change_pct": 9.77,
+   "sma50": 5.91,
+   "sma200": 8.08,
+   "rsi14": 57.56,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/qubt/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ACHR": {
+   "close": 2.97,
+   "day_change_pct": 9.19,
+   "sma50": 3.73,
+   "sma200": 5.15,
+   "rsi14": 41.16,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/achr/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "CBRS": {
+   "close": 142.52,
+   "day_change_pct": 0.72,
+   "sma50": 110.17,
+   "sma200": null,
+   "rsi14": 64.63,
+   "ipo_price": 185.0,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/cbrs/statistics/",
+     "verified": "YES"
+    },
+    {
+     "item": "IPO price $185 (May 13, 2026)",
+     "url": "https://www.cerebras.ai/press-release/cerebras-systems-announces-pricing-of-initial-public-offering",
+     "verified": "YES"
+    }
+   ]
+  },
+  "ADBE": {
+   "close": 205.09,
+   "day_change_pct": 1.3,
+   "sma50": 233.49,
+   "sma200": 241.9,
+   "rsi14": 37.62,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/adbe/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "HPQ": {
+   "close": 29.85,
+   "day_change_pct": 3.0,
+   "sma50": 30.05,
+   "sma200": 26.27,
+   "rsi14": 50.97,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/hpq/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "RUN": {
+   "close": 8.13,
+   "day_change_pct": 5.45,
+   "sma50": 7.66,
+   "sma200": 10.61,
+   "rsi14": 60.94,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/run/statistics/",
+     "verified": "YES"
+    }
+   ]
+  },
+  "FIS": {
+   "close": 24.19,
+   "day_change_pct": 0.88,
+   "sma50": 30.18,
+   "sma200": 39.37,
+   "rsi14": 36.68,
+   "ipo_price": null,
+   "next_earnings": null,
+   "earnings_in_trading_days": null,
+   "major_negative_news": false,
+   "news_cuts_other_way": false,
+   "news": [],
+   "sources": [
+    {
+     "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+     "url": "https://stockanalysis.com/stocks/fis/statistics/",
+     "verified": "YES"
+    }
+   ]
+  }
+ },
+ "gaps": [
+  "news was checked only for the original 8 names, not the other 127",
+  "13 funds (12 ETFs or ETNs plus VCX) have no moving averages or RSI on the pages read, so they are HOLD by default",
+  "next earnings dates are n/a for many names (the pages showed only past dates)",
+  "no IPO prices for SPCX, ANT, HONA or AGLT"
+ ]
+}

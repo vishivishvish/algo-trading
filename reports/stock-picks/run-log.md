@@ -2,6 +2,151 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-21 12:16 IST (manual run, full watchlist)
+
+US session of 2026-12-18 (signals for 2026-12-21). Stocks rallied on a big options expiry day: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%. Full 135-name watchlist, run manually on Dec 21.
+
+- NVDA (Nvidia): SELL (High), close $141.22 (+2.50%), below its averages, RSI 46.1 above 30.
+- TSLA (Tesla): BUY (High), close $393.33 (+4.60%), above its averages, RSI 55.3 at or below 70.
+- TSM (TSMC): SELL (Low), close $355.06 (-0.56%), below its averages, RSI 49.4 above 30; November revenue up 63.5% cuts the other way.
+- GOOGL (Alphabet): SELL (Low), close $282.49 (+0.92%), below its averages, RSI 49.4 above 30; the Gemini Helium launch helped a rebound.
+- META (Meta): BUY (High), close $712.46 (+1.23%), above its averages, RSI 64.8 at or below 70.
+- AAPL (Apple): HOLD (Medium), close $337.76 (+2.75%), trend is mixed.
+- DELL (Dell): SELL (Medium), close $354.25 (+1.28%), below its averages, RSI 51.9 above 30.
+- NFLX (Netflix): SELL (Medium), close $61.53 (+1.74%), below its averages, RSI 52.4 above 30.
+- WMT (Walmart): HOLD (Medium), close $121.78 (+1.38%), trend is mixed.
+- AMZN (Amazon): BUY (High), close $264.38 (+1.91%), above its averages, RSI 57.1 at or below 70.
+- DUOL (Duolingo): BUY (High), close $176.68 (+2.61%), above its averages, RSI 63.4 at or below 70.
+- ORCL (Oracle): HOLD (Medium), close $120.46 (+0.37%), trend is mixed.
+- SPOT (Spotify): BUY (Medium), close $598.79 (+2.86%), above its averages, RSI 45.6 at or below 70.
+- ANT (Anthropic): HOLD (Low), close $155.07 (+12.78%), no moving average yet, so no trend rule can fire; joins the Nasdaq-100 on Monday. Note: ANT is Anthropic, the maker of the model writing this, so read that signal with extra care.
+- JPM (JPMorgan Chase): SELL (High), close $304.23 (+1.11%), below its averages, RSI 40.8 above 30.
+- SNOW (Snowflake): HOLD (Medium), close $294.88 (+3.45%), trend is mixed.
+- CRM (Salesforce): HOLD (Medium), close $157.66 (-0.99%), downtrend but RSI 23.9 is already oversold.
+- HOOD (Robinhood): SELL (Medium), close $73.14 (+0.98%), below its averages, RSI 50.2 above 30.
+- TMUS (T-Mobile US): HOLD (Medium), close $164.96 (+5.42%), trend is mixed.
+- RDDT (Reddit): SELL (Medium), close $107.84 (+7.27%), below its averages, RSI 60.3 above 30.
+- ACN (Accenture): HOLD (Medium), close $222.15 (+3.82%), trend is mixed.
+- AZN (AstraZeneca): SELL (High), close $173.30 (-1.37%), below its averages, RSI 37.9 above 30.
+- SBUX (Starbucks): BUY (Medium), close $104.88 (+2.04%), above its averages, RSI 48.6 at or below 70.
+- BRK.B (Berkshire Hathaway): BUY (High), close $576.17 (+1.69%), above its averages, RSI 56.8 at or below 70.
+- AMD (AMD): BUY (High), close $512.84 (+1.12%), above its averages, RSI 57.6 at or below 70.
+- BLK (BlackRock): HOLD (Medium), close $1,106.31 (+1.21%), trend is mixed.
+- NWG (NatWest): SELL (High), close $14.67 (+0.27%), below its averages, RSI 38.7 above 30.
+- UBER (Uber): SELL (High), close $59.83 (+1.53%), below its averages, RSI 35.2 above 30.
+- SPCX (SpaceX): BUY (Low), close $154.00 (+1.04%), above its averages, RSI 62.7 at or below 70; named in the state AI-safety lawsuit.
+- COST (Costco): HOLD (Medium), close $1,041.02 (+2.09%), trend is mixed.
+- WFC (Wells Fargo): SELL (High), close $78.40 (+1.88%), below its averages, RSI 46.8 above 30.
+- GS (Goldman Sachs): SELL (High), close $822.92 (+1.03%), below its averages, RSI 48.6 above 30.
+- BCS (Barclays): SELL (High), close $20.50 (+0.34%), below its averages, RSI 40.4 above 30.
+- BABA (Alibaba): SELL (High), close $83.64 (+0.07%), below its averages, RSI 37.5 above 30.
+- INTC (Intel): SELL (High), close $58.80 (+0.36%), below its averages, RSI 48.7 above 30.
+- U (Unity Software): BUY (High), close $49.94 (+5.43%), above its averages, RSI 52.0 at or below 70.
+- LLY (Eli Lilly): HOLD (Medium), close $1,315.00 (-0.75%), trend is mixed.
+- QBTS (D-Wave Quantum): HOLD (Medium), close $10.42 (+11.80%), trend is mixed.
+- XAIX (Xtrackers AI and Big Data ETF): HOLD (Low), close $49.63 (+1.14%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- PLTR (Palantir): BUY (High), close $204.26 (+4.86%), above its averages, RSI 67.6 at or below 70.
+- SAP (SAP): HOLD (Medium), close $199.82 (+1.93%), trend is mixed.
+- HD (Home Depot): HOLD (Medium), close $332.20 (+0.63%), trend is mixed.
+- MA (Mastercard): BUY (High), close $654.80 (+1.40%), above its averages, RSI 51.3 at or below 70.
+- MS (Morgan Stanley): SELL (High), close $168.21 (+0.24%), below its averages, RSI 45.9 above 30.
+- CSCO (Cisco): SELL (Medium), close $130.97 (+4.59%), stretched: RSI 76.1 and more than 15% above the 50-day average.
+- FOXA (Fox): BUY (High), close $68.42 (-0.09%), above its averages, RSI 52.2 at or below 70.
+- KO (Coca-Cola): HOLD (Medium), close $93.38 (+0.64%), trend is mixed.
+- QQQ (Invesco QQQ (Nasdaq-100)): HOLD (Low), close $677.90 (+1.57%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- ARKX (ARK Space and Defense Innovation ETF): HOLD (Low), close $29.33 (+2.84%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- MCD (McDonald's): BUY (High), close $282.60 (+1.04%), above its averages, RSI 56.8 at or below 70.
+- NOW (ServiceNow): SELL (High), close $79.49 (+0.44%), below its averages, RSI 33.3 above 30.
+- NVS (Novartis): SELL (High), close $148.82 (-0.59%), below its averages, RSI 39.9 above 30.
+- ASML (ASML): SELL (Medium), close $1,434.43 (+2.74%), below its averages, RSI 55.7 above 30.
+- HSBC (HSBC): SELL (High), close $75.99 (+0.36%), below its averages, RSI 31.2 above 30.
+- GLW (Corning): SELL (Medium), close $111.62 (-0.33%), below its averages, RSI 51.1 above 30.
+- CART (Maplebear (Instacart)): BUY (Medium), close $56.33 (+0.09%), above its averages, RSI 48.5 at or below 70.
+- RKLB (Rocket Lab): HOLD (Medium), close $59.93 (+5.60%), trend is mixed.
+- SPY (SPDR S&P 500 ETF): HOLD (Low), close $727.39 (+1.48%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- VOO (Vanguard S&P 500 ETF): HOLD (Low), close $670.70 (+1.48%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- RY (Royal Bank of Canada): SELL (High), close $178.78 (+0.06%), below its averages, RSI 33.5 above 30.
+- XOM (ExxonMobil): SELL (High), close $154.31 (+2.78%), below its averages, RSI 41.9 above 30.
+- BAC (Bank of America): SELL (High), close $46.56 (+0.98%), below its averages, RSI 43.9 above 30.
+- C (Citigroup): SELL (High), close $110.44 (+2.00%), below its averages, RSI 42.7 above 30.
+- V (Visa): BUY (High), close $428.21 (+1.08%), above its averages, RSI 54.3 at or below 70.
+- Z (Zillow): SELL (High), close $26.95 (-1.01%), below its averages, RSI 39.5 above 30.
+- CCJ (Cameco): SELL (Medium), close $67.80 (-0.03%), below its averages, RSI 51.9 above 30.
+- FTEC (Fidelity MSCI Information Technology ETF): HOLD (Low), close $259.87 (+1.85%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- JNJ (Johnson & Johnson): HOLD (Medium), close $254.11 (+0.47%), trend is mixed.
+- MU (Micron): BUY (High), close $806.37 (-6.22%), above its averages, RSI 54.7 at or below 70.
+- DB (Deutsche Bank): SELL (High), close $31.18 (-0.32%), below its averages, RSI 39.9 above 30.
+- SONY (Sony): HOLD (Medium), close $25.47 (+1.80%), trend is mixed.
+- MAR (Marriott): HOLD (Medium), close $402.97 (+1.19%), trend is mixed.
+- PANW (Palo Alto Networks): BUY (High), close $487.45 (+4.61%), above its averages, RSI 70.0 at or below 70.
+- MRK (Merck): HOLD (Medium), close $136.02 (-1.36%), trend is mixed.
+- LCTU (BlackRock US Carbon Transition Readiness ETF): HOLD (Low), close $77.97 (+1.46%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- ABNB (Airbnb): BUY (High), close $184.37 (+1.05%), above its averages, RSI 53.8 at or below 70.
+- MANU (Manchester United): BUY (High), close $22.46 (-0.97%), above its averages, RSI 51.7 at or below 70.
+- MSFT (Microsoft): HOLD (Medium), close $452.15 (+2.95%), trend is mixed.
+- SHEL (Shell): HOLD (Medium), close $93.62 (+1.38%), trend is mixed.
+- CIFR (Cipher Digital): HOLD (Medium), close $7.84 (+5.38%), trend is mixed.
+- VCX (Fundrise Innovation Fund): HOLD (Low), close $18.78 (+3.76%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- RGTI (Rigetti Computing): HOLD (Medium), close $13.21 (+17.42%), trend is mixed.
+- HLT (Hilton Worldwide): HOLD (Medium), close $350.59 (+0.02%), trend is mixed.
+- KTOS (Kratos Defense): SELL (Medium), close $33.49 (+2.76%), below its averages, RSI 52.9 above 30.
+- AMJB (JPMorgan Alerian MLP Index ETN): HOLD (Low), close $33.37 (+2.14%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- SHOP (Shopify): BUY (High), close $165.71 (-0.55%), above its averages, RSI 62.0 at or below 70.
+- TM (Toyota): BUY (Medium), close $206.25 (+1.92%), above its averages, RSI 47.0 at or below 70.
+- IBM (IBM): BUY (High), close $276.58 (+2.13%), above its averages, RSI 62.2 at or below 70.
+- ORLY (O'Reilly Automotive): SELL (High), close $86.23 (-1.00%), below its averages, RSI 36.2 above 30.
+- GM (General Motors): BUY (High), close $85.10 (+2.08%), above its averages, RSI 54.0 at or below 70.
+- MSI (Motorola Solutions): BUY (High), close $558.38 (+0.98%), above its averages, RSI 63.4 at or below 70.
+- ABBV (AbbVie): HOLD (Medium), close $285.17 (+0.10%), trend is mixed.
+- DASH (DoorDash): SELL (High), close $171.67 (+1.02%), below its averages, RSI 49.8 above 30.
+- CAT (Caterpillar): SELL (High), close $571.11 (+0.26%), below its averages, RSI 48.9 above 30.
+- COUR (Coursera): SELL (High), close $3.77 (+0.53%), below its averages, RSI 47.4 above 30.
+- CMG (Chipotle): BUY (Medium), close $35.73 (+3.30%), above its averages, RSI 46.0 at or below 70.
+- GPRO (GoPro): HOLD (Medium), close $0.46 (-0.30%), downtrend but RSI 29.7 is already oversold.
+- JOBY (Joby Aviation): SELL (High), close $3.78 (+12.50%), below its averages, RSI 45.3 above 30.
+- QCOM (Qualcomm): HOLD (Medium), close $168.85 (+0.50%), trend is mixed.
+- PEP (PepsiCo): HOLD (Medium), close $139.37 (+2.13%), trend is mixed.
+- PATH (UiPath): HOLD (Medium), close $9.12 (+1.45%), downtrend but RSI 27.1 is already oversold.
+- PFE (Pfizer): SELL (High), close $25.79 (-0.85%), below its averages, RSI 30.3 above 30.
+- TMO (Thermo Fisher): BUY (High), close $712.39 (+0.05%), above its averages, RSI 57.3 at or below 70.
+- PYPL (PayPal): HOLD (Medium), close $55.37 (+2.08%), trend is mixed.
+- IVV (iShares Core S&P 500 ETF): HOLD (Low), close $729.86 (+1.47%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- PG (Procter & Gamble): BUY (High), close $174.28 (+1.38%), above its averages, RSI 58.9 at or below 70.
+- DIS (Walt Disney): BUY (High), close $129.12 (+2.18%), above its averages, RSI 57.7 at or below 70.
+- SOXX (iShares Semiconductor ETF): HOLD (Low), close $148.74 (-0.03%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- T (AT&T): HOLD (Medium), close $23.62 (+3.78%), trend is mixed.
+- INTU (Intuit): SELL (High), close $277.76 (+1.36%), below its averages, RSI 41.9 above 30.
+- PINS (Pinterest): SELL (High), close $19.77 (-0.30%), below its averages, RSI 49.5 above 30.
+- SNDK (Sandisk): SELL (High), close $92.32 (-4.38%), below its averages, RSI 45.1 above 30; 8-for-1 split on Nov 20, so check the averages are split-adjusted.
+- NVO (Novo Nordisk): SELL (High), close $38.49 (-4.28%), below its averages, RSI 39.5 above 30.
+- RACE (Ferrari): HOLD (Medium), close $395.89 (+2.13%), trend is mixed.
+- VGT (Vanguard Information Technology ETF): HOLD (Low), close $109.06 (+1.84%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- H (Hyatt): BUY (Medium), close $184.67 (-0.16%), above its averages, RSI 46.9 at or below 70.
+- COIN (Coinbase): SELL (High), close $93.67 (+0.86%), below its averages, RSI 38.4 above 30.
+- BIDU (Baidu): SELL (High), close $62.15 (+0.40%), below its averages, RSI 38.6 above 30.
+- WDAY (Workday): HOLD (Medium), close $164.01 (+0.94%), trend is mixed.
+- BOTZ (Global X Robotics and AI ETF): HOLD (Low), close $31.06 (+0.32%), no moving average yet, so no trend rule can fire; the page shows no moving averages or RSI for this fund.
+- HON (Honeywell): HOLD (Medium), close $227.50 (+2.89%), trend is mixed.
+- AON (Aon): SELL (High), close $320.01 (+1.11%), below its averages, RSI 43.3 above 30.
+- SOUN (SoundHound AI): SELL (High), close $2.72 (+4.21%), below its averages, RSI 41.2 above 30.
+- LYFT (Lyft): SELL (High), close $14.92 (+2.44%), below its averages, RSI 40.5 above 30.
+- HONA (Honeywell Aerospace): BUY (Low), close $171.37 (+1.41%), above its averages, RSI 57.8 at or below 70.
+- SNAP (Snap): HOLD (Medium), close $5.56 (-0.36%), trend is mixed.
+- UL (Unilever): HOLD (Medium), close $63.89 (-0.23%), trend is mixed.
+- AGLT (Agility Robotics): HOLD (Medium), close $13.49 (+5.97%), uptrend but RSI 72.9 is above 70.
+- QUBT (Quantum Computing Inc): HOLD (Medium), close $6.18 (+9.77%), trend is mixed.
+- ACHR (Archer Aviation): SELL (High), close $2.97 (+9.19%), below its averages, RSI 41.2 above 30.
+- CBRS (Cerebras): HOLD (Low), close $142.52 (+0.72%), trend is mixed.
+- ADBE (Adobe): SELL (High), close $205.09 (+1.30%), below its averages, RSI 37.6 above 30.
+- HPQ (HP Inc): HOLD (Medium), close $29.85 (+3.00%), trend is mixed.
+- RUN (Sunrun): HOLD (Medium), close $8.13 (+5.45%), trend is mixed.
+- FIS (Fidelity National Information Services): SELL (High), close $24.19 (+0.88%), below its averages, RSI 36.7 above 30.
+
+Hit rate: nothing scored yet. Report: reports/stock-picks/2026-12-18.md.
+Gaps: news was checked only for the original 8 names, not the other 127; 13 funds (12 ETFs or ETNs plus VCX) have no moving averages or RSI on the pages read, so they are HOLD by default; next earnings dates are n/a for many names (the pages showed only past dates); no IPO prices for SPCX, ANT, HONA or AGLT.
+
+Rules-based signals for research, not financial advice.
+
 ## Run of 2026-12-21 10:19 IST
 
 No new US session since Friday, Dec 18, 2026 (Monday's session has not opened yet), and its report already exists (reports/stock-picks/2026-12-18.md), so no new signals today.

@@ -6,7 +6,7 @@ These are rules-based signals for research, not financial advice. Nothing here p
 
 ## The watchlist
 
-US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). Today: SPCX, NVDA, ANT, TSM, GOOGL, META, AAPL, DELL.
+US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 135 stocks, ADRs and ETFs, from NVDA to FIS.
 
 India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). Today: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers). Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
 

@@ -1,15 +1,142 @@
 # Watchlist for the daily Stock Picks check (a scheduled Claude task).
 # Edit this list to change what gets analyzed. US-listed tickers only (India: config/india_picks.yaml).
 # The task runs Monday to Saturday at 7:47 AM IST and covers the last completed US session.
-tickers:                     # symbol: company name
-  SPCX: SpaceX                 # Nasdaq
-  NVDA: Nvidia                 # Nasdaq
-  ANT: Anthropic               # Nasdaq
-  TSM: TSMC                    # NYSE, ADR
-  GOOGL: Alphabet              # Nasdaq, Class A
-  META: Meta                   # Nasdaq
-  AAPL: Apple                  # Nasdaq
-  DELL: Dell                   # NYSE
+tickers:                     # symbol: company or fund name
+  NVDA: Nvidia
+  TSLA: Tesla
+  TSM: TSMC  # ADR
+  GOOGL: Alphabet  # Class A
+  META: Meta
+  AAPL: Apple
+  DELL: Dell
+  NFLX: Netflix
+  WMT: Walmart
+  AMZN: Amazon
+  DUOL: Duolingo
+  ORCL: Oracle
+  SPOT: Spotify
+  ANT: Anthropic
+  JPM: JPMorgan Chase
+  SNOW: Snowflake
+  CRM: Salesforce
+  HOOD: Robinhood
+  TMUS: T-Mobile US
+  RDDT: Reddit
+  ACN: Accenture
+  AZN: AstraZeneca  # ADR
+  SBUX: Starbucks
+  BRK.B: Berkshire Hathaway  # Class B
+  AMD: AMD
+  BLK: BlackRock
+  NWG: NatWest  # ADR
+  UBER: Uber
+  SPCX: SpaceX
+  COST: Costco
+  WFC: Wells Fargo
+  GS: Goldman Sachs
+  BCS: Barclays  # ADR
+  BABA: Alibaba  # ADR
+  INTC: Intel
+  U: Unity Software
+  LLY: Eli Lilly
+  QBTS: D-Wave Quantum
+  XAIX: Xtrackers AI and Big Data ETF  # ETF
+  PLTR: Palantir
+  SAP: SAP  # ADR
+  HD: Home Depot
+  MA: Mastercard
+  MS: Morgan Stanley
+  CSCO: Cisco
+  FOXA: Fox  # Class A
+  KO: Coca-Cola
+  QQQ: "Invesco QQQ (Nasdaq-100)"  # ETF
+  ARKX: ARK Space and Defense Innovation ETF  # ETF
+  MCD: "McDonald's"
+  NOW: ServiceNow
+  NVS: Novartis  # ADR
+  ASML: ASML  # ADR
+  HSBC: HSBC  # ADR
+  GLW: Corning
+  CART: "Maplebear (Instacart)"
+  RKLB: Rocket Lab
+  SPY: "SPDR S&P 500 ETF"  # ETF
+  VOO: "Vanguard S&P 500 ETF"  # ETF
+  RY: Royal Bank of Canada
+  XOM: ExxonMobil
+  BAC: Bank of America
+  C: Citigroup
+  V: Visa
+  Z: Zillow  # Class C
+  CCJ: Cameco
+  FTEC: Fidelity MSCI Information Technology ETF  # ETF
+  JNJ: "Johnson & Johnson"
+  MU: Micron
+  DB: Deutsche Bank
+  SONY: Sony  # ADR
+  MAR: Marriott
+  PANW: Palo Alto Networks
+  MRK: Merck
+  LCTU: BlackRock US Carbon Transition Readiness ETF  # ETF
+  ABNB: Airbnb
+  MANU: Manchester United
+  MSFT: Microsoft
+  SHEL: Shell  # ADR
+  CIFR: Cipher Digital  # formerly Cipher Mining
+  VCX: Fundrise Innovation Fund  # closed-end fund
+  RGTI: Rigetti Computing
+  HLT: Hilton Worldwide
+  KTOS: Kratos Defense
+  AMJB: JPMorgan Alerian MLP Index ETN  # ETN
+  SHOP: Shopify
+  TM: Toyota  # ADR
+  IBM: IBM
+  ORLY: "O'Reilly Automotive"
+  GM: General Motors
+  MSI: Motorola Solutions
+  ABBV: AbbVie
+  DASH: DoorDash
+  CAT: Caterpillar
+  COUR: Coursera
+  CMG: Chipotle
+  GPRO: GoPro
+  JOBY: Joby Aviation
+  QCOM: Qualcomm
+  PEP: PepsiCo
+  PATH: UiPath
+  PFE: Pfizer
+  TMO: Thermo Fisher
+  PYPL: PayPal
+  IVV: "iShares Core S&P 500 ETF"  # ETF
+  PG: "Procter & Gamble"
+  DIS: Walt Disney
+  SOXX: iShares Semiconductor ETF  # ETF
+  T: "AT&T"
+  INTU: Intuit
+  PINS: Pinterest
+  SNDK: Sandisk
+  NVO: Novo Nordisk  # ADR
+  RACE: Ferrari
+  VGT: Vanguard Information Technology ETF  # ETF
+  H: Hyatt
+  COIN: Coinbase
+  BIDU: Baidu  # ADR
+  WDAY: Workday
+  BOTZ: Global X Robotics and AI ETF  # ETF
+  HON: Honeywell
+  AON: Aon
+  SOUN: SoundHound AI
+  LYFT: Lyft
+  HONA: Honeywell Aerospace  # spun off from Honeywell in 2026
+  SNAP: Snap
+  UL: Unilever  # ADR
+  AGLT: Agility Robotics
+  QUBT: Quantum Computing Inc
+  ACHR: Archer Aviation
+  CBRS: Cerebras
+  ADBE: Adobe
+  HPQ: HP Inc
+  RUN: Sunrun
+  FIS: Fidelity National Information Services
 
 # Extra lines added to a ticker's line in the daily message.
 notes:
