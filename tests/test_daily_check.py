@@ -94,3 +94,11 @@ def test_india_market_uses_its_own_files_and_rupees(tmp_path):
     assert (reports / "run-log.md").read_text().startswith("# India Picks run log")
     assert (reports / "2026-12-21.md").exists()
     assert not (tmp_path / "reports" / "stock-picks").exists()
+
+
+def test_monthly_dividend_flag(tmp_path):
+    cfg = tmp_path / "picks.yaml"
+    cfg.write_text("tickers:\n  AAA: Alpha\n  BBB: Beta\nnotes:\n  BBB: Read this one with care.\nmonthly_dividend:\n  - AAA\n  - BBB\n")
+    _, _, notes, _ = daily_check.load_config(cfg)
+    assert notes["AAA"] == "Pays a dividend every month."
+    assert notes["BBB"] == "Read this one with care. Pays a dividend every month."

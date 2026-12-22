@@ -138,6 +138,10 @@ tickers:                     # symbol: company or fund name
   RUN: Sunrun
   FIS: Fidelity National Information Services
 
+# Symbols that pay a dividend every month. Each gets "Pays a dividend every month." on its line.
+# As of Dec 2026 none on this list do (the dividend payers here, including the AMJB ETN, pay quarterly or less often).
+monthly_dividend: []
+
 # Extra lines added to a ticker's line in the daily message.
 notes:
   ANT: "Note: ANT is Anthropic, the maker of the model writing this, so read that signal with extra care."

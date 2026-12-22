@@ -8,7 +8,9 @@ These are rules-based signals for research, not financial advice. Nothing here p
 
 US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 135 stocks, ADRs, and ETFs, from NVDA to FIS.
 
-India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). Today: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers). Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
+India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). It holds 20 stocks: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers), ICICIBANK, LTF (L&T Finance), HYUNDAI, TMPV and TMCV (the two Tata Motors listings after the 2025 demerger), UNIONBANK, SBIN, CANBK, HAL, MAZDOCK, COCHINSHIP, CIPLA and ASIANPAINT. Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
+
+Both files have a `monthly_dividend` list. Any symbol there that pays a dividend every month gets "Pays a dividend every month." on its line. As of Dec 2026 neither list has a monthly payer.
 
 Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
 
@@ -32,7 +34,7 @@ A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Monday to 
 
 For each market:
 
-1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number.
+1. It gathers each ticker's numbers from public web sources, without needing anyone to approve a page (see the task's prompt for the order of sources), and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number.
 2. It runs:
 
    ```bash

@@ -9,11 +9,28 @@ tickers:                     # NSE symbol: company name
   SWIGGY: Swiggy
   ETERNAL: Zomato              # listed company renamed Eternal Ltd in 2025
   KALYANKJIL: Kalyan Jewellers
+  ICICIBANK: ICICI Bank
+  LTF: L&T Finance            # formerly L&T Finance Holdings (LTFH)
+  HYUNDAI: Hyundai India       # Hyundai Motor India Ltd
+  TMPV: Tata Motors Passenger Vehicles   # the original Tata Motors listing, renamed after the 2025 demerger
+  TMCV: Tata Motors (commercial vehicles)  # demerged CV business, listed Nov 2025
+  UNIONBANK: Union Bank of India
+  SBIN: SBI                    # State Bank of India
+  CANBK: Canara Bank
+  HAL: HAL                     # Hindustan Aeronautics Ltd
+  MAZDOCK: Mazagon Dock        # Mazagon Dock Shipbuilders Ltd
+  COCHINSHIP: Cochin Shipyard
+  CIPLA: Cipla
+  ASIANPAINT: Asian Paints
 
 # Companies on the list that have no NSE listing yet. They get a line in the message but no signal.
 # Once one lists, move it to "tickers" with its NSE symbol.
 not_listed:
   Zepto: "not listed yet (IPO filed but on hold), so there are no market numbers to apply the rules to"
+
+# Symbols that pay a dividend every month. Each gets "Pays a dividend every month." on its line.
+# As of Dec 2026 no stock on this list pays monthly (Indian companies usually pay once or twice a year).
+monthly_dividend: []
 
 # Extra lines added to a ticker's line in the daily message.
 notes:

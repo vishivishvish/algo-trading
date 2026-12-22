@@ -28,6 +28,7 @@ from stock_picks.markets import MARKETS, US, Market  # noqa: E402
 from stock_picks.rules import TickerData, decide  # noqa: E402
 
 REPORTS = ROOT / "reports" / "stock-picks"
+MONTHLY_DIVIDEND_NOTE = "Pays a dividend every month."
 NUMERIC = ("close", "day_change_pct", "sma50", "sma200", "rsi14", "ipo_price")
 
 
@@ -42,7 +43,11 @@ def load_config(path: Path):
         tickers, names = list(raw), {t: n for t, n in raw.items() if n}
     else:
         tickers, names = list(raw), {}
-    return tickers, names, cfg.get("notes", {}) or {}, cfg.get("not_listed", {}) or {}
+    notes = dict(cfg.get("notes", {}) or {})
+    # "monthly_dividend" lists the symbols that pay a dividend every month; each gets a flag on its line.
+    for t in cfg.get("monthly_dividend", []) or []:
+        notes[t] = (notes[t] + " " if t in notes else "") + MONTHLY_DIVIDEND_NOTE
+    return tickers, names, notes, cfg.get("not_listed", {}) or {}
 
 
 def fill_from_closes(info: dict) -> None:
