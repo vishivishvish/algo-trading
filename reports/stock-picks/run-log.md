@@ -2,6 +2,10 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-22 08:01 IST
+
+US session of 2026-12-21 not processed: every stockanalysis.com fetch was blocked (the fetch tool needed a permission approval that nobody could answer in an unattended run), and the copies reachable through search were stale (Dec 18). No snapshot, report or picks written; the Dec 18 picks are not yet scored.
+
 ## Run of 2026-12-21 12:16 IST (manual run, full watchlist)
 
 US session of 2026-12-18 (signals for 2026-12-21). Stocks rallied on a big options expiry day: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%. Full 135-name watchlist, run manually on Dec 21.

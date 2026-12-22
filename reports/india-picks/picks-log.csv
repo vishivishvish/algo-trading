@@ -1,0 +1,8 @@
+date,ticker,close_inr,day_change_pct,above_50dma,above_200dma,rsi14,signal,confidence,next_day_change_pct
+2026-12-21,GROWW,240.98,-2.09,yes,yes,63.90,BUY,High,
+2026-12-21,PWL,145.09,0.30,yes,yes,59.70,BUY,High,
+2026-12-21,INDIGO,5545.00,-0.66,n/a,n/a,n/a,HOLD,Low,
+2026-12-21,HDFCBANK,868.45,-0.91,yes,yes,61.30,BUY,High,
+2026-12-21,SWIGGY,212.99,0.00,n/a,n/a,45.54,HOLD,Low,
+2026-12-21,ETERNAL,401.40,-2.16,yes,yes,62.29,BUY,High,
+2026-12-21,KALYANKJIL,684.35,-5.71,yes,yes,52.50,BUY,High,

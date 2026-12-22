@@ -1,0 +1,207 @@
+{
+  "session_date": "2026-12-21",
+  "next_session_date": "2026-12-22",
+  "market_note": "Indian stocks fell on broad selling led by PSU banks and pharma: Nifty 50 -0.65% to 25,562.55, Sensex -0.45% to 83,277.82.",
+  "tickers": {
+    "GROWW": {
+      "close": 240.98,
+      "day_change_pct": -2.09,
+      "sma50": 215.6,
+      "sma200": 197.0,
+      "rsi14": 63.9,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 146.0,
+      "high_52w": 247.64,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Touched a new 52-week high of 247.64 intraday before closing lower.",
+        "Recent headline: hit a record high of 246.90 and plans a 100 crore investment in its GIFT City subsidiary (Kotak Neo)."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/GROWW/3313690/billionbrains-garage-ventures-ltd",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://www.kotakneo.com/news/stocks/groww-share-price-hits-fresh-record-high-of-246-90-company-plans-100-crore-investment-in-gift-city-subsidiary",
+          "verified": "YES"
+        }
+      ]
+    },
+    "PWL": {
+      "close": 145.09,
+      "day_change_pct": 0.3,
+      "sma50": 134.92,
+      "sma200": 119.98,
+      "rsi14": 59.7,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Rallied about 9% on Dec 9 on edtech growth news (Upstox); no negative news found."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://dhan.co/stocks/physicswallah-ltd-technical-analysis/",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://upstox.com/news/market-news/stocks/physics-wallah-share-price-why-did-the-ed-tech-stock-rally-over-9-on-december-9/article-204738/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "INDIGO": {
+      "close": 5545.0,
+      "day_change_pct": -0.66,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 3895.2,
+      "high_52w": 5822.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://trendlyne.com/equity/1784/INDIGO/interglobe-aviation-ltd/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no page gave its Dec 21 averages or RSI"
+    },
+    "HDFCBANK": {
+      "close": 868.45,
+      "day_change_pct": -0.91,
+      "sma50": 792.8,
+      "sma200": 772.7,
+      "rsi14": 61.3,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 669.2,
+      "high_52w": 1006.4,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/HDFCBANK/533/hdfc-bank-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "SWIGGY": {
+      "close": 212.99,
+      "day_change_pct": 0.0,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": 45.54,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 169.0,
+      "high_52w": 420.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day change (-0.01 vs 213.00), RSI, 52-week range",
+          "url": "https://www.indmoney.com/stocks/swiggy-ltd-share-price/technical-analysis",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "averages on the only fresh page looked unreliable, so left out"
+    },
+    "ETERNAL": {
+      "close": 401.4,
+      "day_change_pct": -2.16,
+      "sma50": 360.6,
+      "sma200": 297.57,
+      "rsi14": 62.29,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Hit a record high on Dec 9 as market value crossed 4 lakh crore on quick-commerce growth (Business Today)."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://dhan.co/stocks/zomato-ltd-technical-analysis/",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://www.businesstoday.in/markets/stocks/story/eternal-shares-rise-7-hit-record-high-heres-why-572077-2026-12-09",
+          "verified": "YES"
+        }
+      ]
+    },
+    "KALYANKJIL": {
+      "close": 684.35,
+      "day_change_pct": -5.71,
+      "sma50": 622.2,
+      "sma200": 508.0,
+      "rsi14": 52.5,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 327.05,
+      "high_52w": 734.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Fell 5.7% amid the broad market sell-off; no company-specific news found. It had made a new 52-week high on Dec 18."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/KALYANKJIL/447071/kalyan-jewellers-india-ltd/",
+          "verified": "YES"
+        },
+        {
+          "item": "day move cross-check (684.60, -5.70%) and reason",
+          "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-21",
+          "verified": "YES"
+        }
+      ]
+    }
+  },
+  "gaps": [
+    "INDIGO: no Dec 21 page gave its 50-day, 200-day or RSI (Trendlyne and Dhan copies were from Dec 18), so they are null",
+    "SWIGGY: the only fresh page (INDmoney) showed 50-day and 200-day averages of about 213 that conflict with its -48% one-year move, so they are null; day change computed as 0.00% from -0.01 on 213.00",
+    "next results dates were not shown on any page read, so they are null for all seven",
+    "52-week range not found for PWL and ETERNAL",
+    "Zepto: still unlisted as of Dec 21, 2026 (IPO deferred), per buyunlistedshares.com",
+    "news checked by headline search for the five BUY names and KALYANKJIL (the only mover over 5%); no major negative company news found"
+  ]
+}
