@@ -28,9 +28,26 @@ tickers:                     # NSE symbol: company name
 not_listed:
   Zepto: "not listed yet (IPO filed but on hold), so there are no market numbers to apply the rules to"
 
-# How often a symbol pays a dividend (monthly or quarterly). Each one listed gets "Pays a <frequency> dividend."
-# As of Dec 2026 none on this list pays quarterly or monthly (Indian companies usually pay once or twice a year).
-dividend_frequency: {}
+# How often a symbol pays a regular dividend (monthly, quarterly, twice-yearly or yearly). Each one listed gets
+# "Pays a <frequency> dividend." on its line. "twice-yearly" means an interim plus a final dividend most years.
+# GROWW, PWL, SWIGGY and ETERNAL pay none; TMCV (listed Nov 2025) has no payout record yet. Built on 22 Dec 2026
+# from general knowledge; the daily run reports any page that contradicts it.
+dividend_frequency:
+  HDFCBANK: yearly
+  ICICIBANK: yearly
+  SBIN: yearly
+  CANBK: yearly
+  UNIONBANK: yearly
+  LTF: yearly
+  CIPLA: yearly
+  KALYANKJIL: yearly
+  INDIGO: yearly
+  HYUNDAI: yearly
+  TMPV: yearly
+  HAL: twice-yearly
+  MAZDOCK: twice-yearly
+  COCHINSHIP: twice-yearly
+  ASIANPAINT: twice-yearly
 
 # Extra lines added to a ticker's line in the daily message.
 notes:

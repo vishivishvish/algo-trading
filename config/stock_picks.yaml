@@ -138,9 +138,9 @@ tickers:                     # symbol: company or fund name
   RUN: Sunrun
   FIS: Fidelity National Information Services
 
-# How often a symbol pays a dividend (monthly or quarterly). Each one listed gets "Pays a <frequency> dividend."
-# on its line. Names that pay twice a year or less (for example FOXA, DIS, TM, SONY, AZN, NVO, BCS, NWG, SAP, NVS,
-# DB, BABA, CCJ, RACE, BOTZ, ARKX) or pay nothing are left out. Built on 22 Dec 2026 from general knowledge;
+# How often a symbol pays a regular dividend (monthly, quarterly, twice-yearly or yearly). Each one listed gets
+# "Pays a <frequency> dividend." on its line. Names that pay nothing, or whose payout was not clear
+# (MANU, BOTZ, ARKX, XAIX, LCTU, HONA), are left out. Built on 22 Dec 2026 from general knowledge;
 # the daily run reports any page that contradicts it.
 dividend_frequency:
   NVDA: quarterly
@@ -208,6 +208,20 @@ dividend_frequency:
   FTEC: quarterly
   SOXX: quarterly
   AMJB: quarterly
+  FOXA: twice-yearly
+  DIS: twice-yearly
+  TM: twice-yearly
+  SONY: twice-yearly
+  AZN: twice-yearly
+  NVO: twice-yearly
+  BCS: twice-yearly
+  NWG: twice-yearly
+  SAP: yearly
+  NVS: yearly
+  DB: yearly
+  BABA: yearly
+  CCJ: yearly
+  RACE: yearly
 
 # Extra lines added to a ticker's line in the daily message.
 notes:
