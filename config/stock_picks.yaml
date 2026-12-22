@@ -138,9 +138,76 @@ tickers:                     # symbol: company or fund name
   RUN: Sunrun
   FIS: Fidelity National Information Services
 
-# Symbols that pay a dividend every month. Each gets "Pays a dividend every month." on its line.
-# As of Dec 2026 none on this list do (the dividend payers here, including the AMJB ETN, pay quarterly or less often).
-monthly_dividend: []
+# How often a symbol pays a dividend (monthly or quarterly). Each one listed gets "Pays a <frequency> dividend."
+# on its line. Names that pay twice a year or less (for example FOXA, DIS, TM, SONY, AZN, NVO, BCS, NWG, SAP, NVS,
+# DB, BABA, CCJ, RACE, BOTZ, ARKX) or pay nothing are left out. Built on 22 Dec 2026 from general knowledge;
+# the daily run reports any page that contradicts it.
+dividend_frequency:
+  NVDA: quarterly
+  TSM: quarterly
+  GOOGL: quarterly
+  META: quarterly
+  AAPL: quarterly
+  DELL: quarterly
+  WMT: quarterly
+  ORCL: quarterly
+  JPM: quarterly
+  CRM: quarterly
+  TMUS: quarterly
+  ACN: quarterly
+  SBUX: quarterly
+  BLK: quarterly
+  COST: quarterly
+  WFC: quarterly
+  GS: quarterly
+  LLY: quarterly
+  HD: quarterly
+  MA: quarterly
+  MS: quarterly
+  CSCO: quarterly
+  KO: quarterly
+  MCD: quarterly
+  ASML: quarterly
+  HSBC: quarterly
+  GLW: quarterly
+  RY: quarterly
+  XOM: quarterly
+  BAC: quarterly
+  C: quarterly
+  V: quarterly
+  JNJ: quarterly
+  MU: quarterly
+  MAR: quarterly
+  MRK: quarterly
+  SHEL: quarterly
+  HLT: quarterly
+  IBM: quarterly
+  GM: quarterly
+  MSI: quarterly
+  ABBV: quarterly
+  CAT: quarterly
+  QCOM: quarterly
+  PEP: quarterly
+  PFE: quarterly
+  TMO: quarterly
+  PYPL: quarterly
+  PG: quarterly
+  T: quarterly
+  INTU: quarterly
+  H: quarterly
+  HON: quarterly
+  AON: quarterly
+  UL: quarterly
+  HPQ: quarterly
+  FIS: quarterly
+  QQQ: quarterly
+  SPY: quarterly
+  VOO: quarterly
+  IVV: quarterly
+  VGT: quarterly
+  FTEC: quarterly
+  SOXX: quarterly
+  AMJB: quarterly
 
 # Extra lines added to a ticker's line in the daily message.
 notes:

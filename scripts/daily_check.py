@@ -28,7 +28,6 @@ from stock_picks.markets import MARKETS, US, Market  # noqa: E402
 from stock_picks.rules import TickerData, decide  # noqa: E402
 
 REPORTS = ROOT / "reports" / "stock-picks"
-MONTHLY_DIVIDEND_NOTE = "Pays a dividend every month."
 NUMERIC = ("close", "day_change_pct", "sma50", "sma200", "rsi14", "ipo_price")
 
 
@@ -44,9 +43,11 @@ def load_config(path: Path):
     else:
         tickers, names = list(raw), {}
     notes = dict(cfg.get("notes", {}) or {})
-    # "monthly_dividend" lists the symbols that pay a dividend every month; each gets a flag on its line.
-    for t in cfg.get("monthly_dividend", []) or []:
-        notes[t] = (notes[t] + " " if t in notes else "") + MONTHLY_DIVIDEND_NOTE
+    # "dividend_frequency" maps a symbol to how often it pays a dividend (monthly or quarterly);
+    # each gets a flag on its line.
+    for t, freq in (cfg.get("dividend_frequency", {}) or {}).items():
+        flag = f"Pays a {freq} dividend."
+        notes[t] = (notes[t] + " " if t in notes else "") + flag
     return tickers, names, notes, cfg.get("not_listed", {}) or {}
 
 
@@ -106,7 +107,8 @@ def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROO
         if snapshot["tickers"][d.ticker].get("day_change_pct") is not None
     }
     scoring.fill_next_day(rows, snapshot["session_date"], day_changes)
-    rates_line = scoring.hit_rate_line(scoring.hit_rates(rows))
+    rates_line = (scoring.scorecard_line(scoring.buy_sell_scorecard(rows)) + "\n"
+                  + scoring.hit_rate_line(scoring.hit_rates(rows)))
 
     rows = [r for r in rows if r["date"] != snapshot["session_date"]]
     rows += report.csv_rows(snapshot, decisions, market.close_column)

@@ -81,3 +81,58 @@ def hit_rate_line(rates: Dict[str, Dict[str, int]]) -> str:
             label = "overall" if key == "ALL" else key
             parts.append(f"{label} {s['hits']}/{s['scored']} ({100 * s['hits'] / s['scored']:.0f}%)")
     return "Hit rate: " + ", ".join(parts) + "."
+
+
+def signed_return(signal: str, move: float) -> float:
+    """Next-day profit in % of a one-day position: long for a BUY, short for a SELL."""
+    return move if signal == "BUY" else -move
+
+
+def buy_sell_scorecard(rows: List[Dict[str, str]]) -> Dict:
+    """Success rate and net profit of the BUY and SELL picks: for the most recent scored session
+    and cumulatively since the first logged session.
+
+    Net profit assumes an equal amount in every BUY (held long) and SELL (held short) for one day,
+    before costs. A session's net is the average of its picks' returns; the cumulative net compounds
+    those session nets."""
+    by_date: Dict[str, List[float]] = {}
+    hits_by_date: Dict[str, int] = {}
+    for r in rows:
+        move = r.get("next_day_change_pct")
+        if r.get("signal") not in ("BUY", "SELL") or not move:
+            continue
+        m = float(move)
+        by_date.setdefault(r["date"], []).append(signed_return(r["signal"], m))
+        hits_by_date[r["date"]] = hits_by_date.get(r["date"], 0) + int(is_hit(r["signal"], m))
+    if not by_date:
+        return {}
+    dates = sorted(by_date)
+    last = dates[-1]
+    growth = 1.0
+    for d in dates:
+        growth *= 1 + sum(by_date[d]) / len(by_date[d]) / 100
+    return {
+        "last_date": last,
+        "last_hits": hits_by_date[last],
+        "last_count": len(by_date[last]),
+        "last_net_pct": sum(by_date[last]) / len(by_date[last]),
+        "first_date": dates[0],
+        "sessions": len(dates),
+        "all_hits": sum(hits_by_date.values()),
+        "all_count": sum(len(v) for v in by_date.values()),
+        "all_net_pct": (growth - 1) * 100,
+    }
+
+
+def scorecard_line(card: Dict) -> str:
+    if not card:
+        return "Buy/Sell scorecard: nothing scored yet."
+    def pct(x):
+        return f"{x:+.2f}%"
+    return (
+        f"Buy/Sell scorecard: picks of {card['last_date']}: {card['last_hits']}/{card['last_count']} right "
+        f"({100 * card['last_hits'] / card['last_count']:.0f}%), net profit {pct(card['last_net_pct'])}. "
+        f"Since {card['first_date']} ({card['sessions']} session{'s' if card['sessions'] != 1 else ''}): {card['all_hits']}/{card['all_count']} right "
+        f"({100 * card['all_hits'] / card['all_count']:.0f}%), net profit {pct(card['all_net_pct'])} compounded. "
+        "(Equal amount in each pick, BUY held long and SELL held short for one day, before costs.)"
+    )

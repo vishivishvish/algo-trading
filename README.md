@@ -10,7 +10,7 @@ US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 13
 
 India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). It holds 20 stocks: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers), ICICIBANK, LTF (L&T Finance), HYUNDAI, TMPV and TMCV (the two Tata Motors listings after the 2025 demerger), UNIONBANK, SBIN, CANBK, HAL, MAZDOCK, COCHINSHIP, CIPLA and ASIANPAINT. Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
 
-Both files have a `monthly_dividend` list. Any symbol there that pays a dividend every month gets "Pays a dividend every month." on its line. As of Dec 2026 neither list has a monthly payer.
+Both files have a `dividend_frequency` list of the symbols that pay a dividend monthly or quarterly; each gets "Pays a quarterly dividend." (or monthly) on its line. As of Dec 2026 the US list has 65 quarterly payers and the India list has none.
 
 Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
 
@@ -25,6 +25,7 @@ All in [`src/stock_picks/rules.py`](src/stock_picks/rules.py):
 - **HOLD:** everything else.
 - **Confidence:** Low if a key number is missing or the news cuts the other way. High if trend, RSI and news all agree. Medium otherwise.
 - **Hit rate:** a BUY is a hit if the next day closed up, a SELL if it closed down, a HOLD if the move stayed within 1% either way.
+- **Buy/Sell scorecard:** every message also gives, for the BUY and SELL picks only, the success rate and the net profit of the previous session's picks, and the same two numbers since the first logged session. Net profit assumes an equal amount in each pick, BUY held long and SELL held short for one day, before costs; the cumulative figure compounds the daily nets.
 
 RSI uses Wilder's own smoothing ([`src/stock_picks/indicators.py`](src/stock_picks/indicators.py)), from his 1978 book *New Concepts in Technical Trading Systems*.
 

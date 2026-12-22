@@ -28,9 +28,9 @@ tickers:                     # NSE symbol: company name
 not_listed:
   Zepto: "not listed yet (IPO filed but on hold), so there are no market numbers to apply the rules to"
 
-# Symbols that pay a dividend every month. Each gets "Pays a dividend every month." on its line.
-# As of Dec 2026 no stock on this list pays monthly (Indian companies usually pay once or twice a year).
-monthly_dividend: []
+# How often a symbol pays a dividend (monthly or quarterly). Each one listed gets "Pays a <frequency> dividend."
+# As of Dec 2026 none on this list pays quarterly or monthly (Indian companies usually pay once or twice a year).
+dividend_frequency: {}
 
 # Extra lines added to a ticker's line in the daily message.
 notes:

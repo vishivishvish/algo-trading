@@ -1,4 +1,4 @@
-from stock_picks.scoring import fill_next_day, hit_rate_line, hit_rates, is_hit
+from stock_picks.scoring import buy_sell_scorecard, fill_next_day, hit_rate_line, hit_rates, is_hit, scorecard_line
 
 
 def rows():
@@ -40,3 +40,25 @@ def test_hit_rates_and_line():
 
 def test_hit_rate_line_when_empty():
     assert hit_rate_line(hit_rates([])) == "Hit rate: nothing scored yet."
+
+
+def test_buy_sell_scorecard():
+    r = [
+        {"date": "2026-12-17", "ticker": "AAA", "signal": "BUY", "next_day_change_pct": "2.00"},
+        {"date": "2026-12-17", "ticker": "BBB", "signal": "SELL", "next_day_change_pct": "2.00"},
+        {"date": "2026-12-17", "ticker": "CCC", "signal": "HOLD", "next_day_change_pct": "5.00"},
+        {"date": "2026-12-18", "ticker": "AAA", "signal": "BUY", "next_day_change_pct": "1.00"},
+        {"date": "2026-12-18", "ticker": "BBB", "signal": "SELL", "next_day_change_pct": "-3.00"},
+        {"date": "2026-12-21", "ticker": "AAA", "signal": "BUY", "next_day_change_pct": ""},
+    ]
+    c = buy_sell_scorecard(r)
+    assert c["last_date"] == "2026-12-18" and (c["last_hits"], c["last_count"]) == (2, 2)
+    assert abs(c["last_net_pct"] - 2.0) < 1e-9          # (+1 + 3) / 2
+    assert (c["all_hits"], c["all_count"], c["sessions"]) == (3, 4, 2)
+    assert abs(c["all_net_pct"] - 2.0) < 1e-9           # day 1 nets 0%, day 2 nets +2%
+    line = scorecard_line(c)
+    assert "2/2 right (100%), net profit +2.00%" in line and "3/4 right (75%)" in line
+
+
+def test_scorecard_when_empty():
+    assert scorecard_line(buy_sell_scorecard([])) == "Buy/Sell scorecard: nothing scored yet."
