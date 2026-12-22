@@ -121,7 +121,21 @@ def run(snapshot_path: Path, run_time: str, write: bool = True, root: Path = ROO
         scoring.write_log(log_path, rows, market.close_column)
         (root / report_rel).write_text(report.report_markdown(snapshot, decisions, notes, rates_line, market, not_listed, names))
         report.prepend_run_log(reports / "run-log.md", run_time, msg, market.run_log_title)
+        update_readme_scorecard(root, run_time)
     return msg
+
+
+def update_readme_scorecard(root: Path, run_time: str) -> None:
+    """Refresh the scorecard table in README.md from every market's picks-log.csv."""
+    readme = root / "README.md"
+    if not readme.exists():
+        return
+    cards = {}
+    for m in MARKETS.values():
+        label = "US" if m.key == "us" else m.key.capitalize()
+        cards[label] = scoring.buy_sell_scorecard(scoring.read_log(root / m.reports_dir / "picks-log.csv"))
+    text = readme.read_text()
+    readme.write_text(scoring.replace_readme_block(text, scoring.scorecard_table(cards, run_time)))
 
 
 def main() -> None:

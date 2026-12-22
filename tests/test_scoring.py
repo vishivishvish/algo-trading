@@ -1,4 +1,4 @@
-from stock_picks.scoring import buy_sell_scorecard, fill_next_day, hit_rate_line, hit_rates, is_hit, scorecard_line
+from stock_picks.scoring import README_END, README_START, replace_readme_block, scorecard_table, buy_sell_scorecard, fill_next_day, hit_rate_line, hit_rates, is_hit, scorecard_line
 
 
 def rows():
@@ -62,3 +62,13 @@ def test_buy_sell_scorecard():
 
 def test_scorecard_when_empty():
     assert scorecard_line(buy_sell_scorecard([])) == "Buy/Sell scorecard: nothing scored yet."
+
+
+def test_readme_block_replaced():
+    readme = "# Title\n\n" + README_START + "\nold\n" + README_END + "\n\nRest.\n"
+    c = buy_sell_scorecard([{"date": "2026-12-18", "ticker": "A", "signal": "BUY", "next_day_change_pct": "1.00"}])
+    out = replace_readme_block(readme, scorecard_table({"US": c, "India": {}}, "2026-12-23 07:47 IST"))
+    assert "old" not in out and out.startswith("# Title") and out.endswith("Rest.\n")
+    assert "| US | 2026-12-18 | 1/1 (100%) | +1.00% |" in out
+    assert "| India | nothing scored yet |" in out
+    assert replace_readme_block("no markers", "x") == "no markers"

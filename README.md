@@ -4,6 +4,19 @@ A daily Buy / Sell / Hold check on two small watchlists, one of US stocks and on
 
 These are rules-based signals for research, not financial advice. Nothing here places orders.
 
+## Scorecard
+
+<!-- scorecard:start -->
+_Updated automatically by each daily run. Last update: 2026-12-22 10:19 IST._
+
+| Market | Last scored picks | Success (last) | Net profit (last) | Since | Sessions | Success (cumulative) | Net profit (cumulative) |
+|---|---|---|---|---|---|---|---|
+| US | 2026-12-18 | 33/80 (41%) | -0.27% | 2026-12-18 | 1 | 33/80 (41%) | -0.27% |
+| India | nothing scored yet | | | | | | |
+
+Only BUY and SELL picks count. Net profit assumes an equal amount in each pick, BUY held long and SELL held short for one day, before costs; the cumulative figure compounds the daily nets.
+<!-- scorecard:end -->
+
 ## The watchlist
 
 US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 135 stocks, ADRs, and ETFs, from NVDA to FIS.
@@ -31,21 +44,26 @@ RSI uses Wilder's own smoothing ([`src/stock_picks/indicators.py`](src/stock_pic
 
 ## How the daily check runs
 
-A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Monday to Saturday at 7:47 AM IST. That is after the US session closes and before the NSE opens, so it covers the last completed session in each market. If a market had no new session since its last report (weekends, holidays, and every Monday run), it logs one line saying so.
+A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Monday to Saturday at 7:47 AM IST. That is after the US session closes and before the NSE opens, so it covers the last completed session in each market. If a market had no new session since its last report (weekends, holidays, and every Monday run), it logs one line saying so. The run is unattended, so it only uses steps that need no one to approve anything.
 
 For each market:
 
-1. It gathers each ticker's numbers from public web sources, without needing anyone to approve a page (see the task's prompt for the order of sources), and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number.
+1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number. Sources, in order:
+   - **The shell, if allowed.** If stockanalysis.com, dhan.co and trendlyne.com are in the account's allowed domains (Settings > Capabilities), it downloads the pages directly with `curl`: fast, always fresh, no limits.
+   - **Otherwise, web search then fetch.** A page can only be fetched without approval if a web search returned its exact address, so it searches for each ticker's page (stockanalysis.com for the US, dhan.co, Trendlyne or INDmoney for India) and fetches what the search returns. Fetches are capped at about 35 to 40 an hour, so a full US run can take a few hours: India is finished and sent first, the US follows.
+   - A page whose price is not from the session date is rejected (stored copies are common). A number that can't be found fresh is left empty and listed under "gaps"; it is never guessed. Finviz is not used, since it refuses automated fetches.
+   - News is checked for every BUY and SELL and for moves over 5%.
 2. It runs:
 
    ```bash
    pip install -r requirements.txt
+   python -m pytest tests/ -q
    python scripts/daily_check.py --snapshot data/snapshots/YYYY-MM-DD.json --run-time "YYYY-MM-DD HH:MM IST"
    python scripts/daily_check.py --market india --snapshot data/india-snapshots/YYYY-MM-DD.json --run-time "YYYY-MM-DD HH:MM IST"
    ```
 
-3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md` (India: `reports/india-picks/`), adds one row per ticker to that folder's `picks-log.csv`, fills in the previous session's next-day moves, and puts the chat message at the top of that folder's `run-log.md`. It prints the same message.
-4. The task commits, pushes and sends both messages, US first, then India.
+3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md` (India: `reports/india-picks/`), adds one row per ticker to that folder's `picks-log.csv`, fills in the previous session's next-day moves, puts the chat message at the top of that folder's `run-log.md`, and refreshes the Scorecard table at the top of this README. It prints the same message, which starts with the Buy/Sell scorecard.
+4. The task commits and pushes, then sends the messages: the scorecard first, then a short US summary (BUY, SELL and HOLD lists, with dividend payers marked "(div)"), then the India message.
 
 Add `--dry-run` to print the message without writing anything.
 
@@ -100,7 +118,7 @@ src/stock_picks/
   scoring.py                   next-day results and hit rates
   report.py                    the report, CSV rows, run log and chat message
   markets.py                   per-market labels, currency and folders (US, India)
-scripts/daily_check.py         runs one day's snapshot through everything
+scripts/daily_check.py         runs one day's snapshot through everything and refreshes the README scorecard
 data/snapshots/                one JSON file of inputs per US session
 data/india-snapshots/          one JSON file of inputs per NSE session
 reports/stock-picks/           US daily reports, picks-log.csv and run-log.md

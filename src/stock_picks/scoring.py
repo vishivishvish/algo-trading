@@ -136,3 +136,38 @@ def scorecard_line(card: Dict) -> str:
         f"({100 * card['all_hits'] / card['all_count']:.0f}%), net profit {pct(card['all_net_pct'])} compounded. "
         "(Equal amount in each pick, BUY held long and SELL held short for one day, before costs.)"
     )
+
+
+README_START = "<!-- scorecard:start -->"
+README_END = "<!-- scorecard:end -->"
+
+
+def scorecard_table(cards: Dict[str, Dict], updated: str) -> str:
+    """Markdown table of the Buy/Sell scorecard per market, for the README."""
+    lines = [
+        README_START,
+        f"_Updated automatically by each daily run. Last update: {updated}._",
+        "",
+        "| Market | Last scored picks | Success (last) | Net profit (last) | Since | Sessions | Success (cumulative) | Net profit (cumulative) |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for label, c in cards.items():
+        if not c:
+            lines.append(f"| {label} | nothing scored yet | | | | | | |")
+            continue
+        lines.append(
+            f"| {label} | {c['last_date']} | {c['last_hits']}/{c['last_count']} ({100 * c['last_hits'] / c['last_count']:.0f}%) "
+            f"| {c['last_net_pct']:+.2f}% | {c['first_date']} | {c['sessions']} "
+            f"| {c['all_hits']}/{c['all_count']} ({100 * c['all_hits'] / c['all_count']:.0f}%) | {c['all_net_pct']:+.2f}% |"
+        )
+    lines += ["", "Only BUY and SELL picks count. Net profit assumes an equal amount in each pick, BUY held long and SELL held short "
+              "for one day, before costs; the cumulative figure compounds the daily nets.", README_END]
+    return "\n".join(lines)
+
+
+def replace_readme_block(readme: str, block: str) -> str:
+    """Swap the text between the scorecard markers (markers included) for block. Unchanged if the markers are missing."""
+    i, j = readme.find(README_START), readme.find(README_END)
+    if i == -1 or j == -1 or j < i:
+        return readme
+    return readme[:i] + block + readme[j + len(README_END):]
