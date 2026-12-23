@@ -1,6 +1,6 @@
 # algo-trading
 
-A daily Buy / Sell / Hold check on two small watchlists, one of US stocks and one of Indian (NSE) stocks. Every signal comes from the same fixed rules, every pick is logged, and every pick is scored against what the stock did the next day, so we can see whether the rules actually work.
+A daily Buy/Sell/Hold check on two small watchlists, one of US stocks and one of Indian (NSE) stocks. Every signal comes from the same fixed rules, every pick is logged, and every pick is scored against what the stock did the next day, so we can see whether the rules actually work.
 
 These are rules-based signals for research, not financial advice. Nothing here places orders.
 
