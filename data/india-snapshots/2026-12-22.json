@@ -1,0 +1,543 @@
+{
+  "session_date": "2026-12-22",
+  "next_session_date": "2026-12-23",
+  "market_note": "Indian stocks fell for a second day as oil stayed high: Nifty 50 -0.38% to 25,465.20, Sensex -0.54% to 82,831.56.",
+  "tickers": {
+    "GROWW": {
+      "close": 235.5,
+      "day_change_pct": -2.27,
+      "sma50": 215.6,
+      "sma200": 197.03,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 146.0,
+      "high_52w": 247.64,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day (indicators as of the Dec 21 close)",
+          "url": "https://dhan.co/stocks/billionbrains-garage-ventures-ltd-technical-analysis/",
+          "verified": "YES"
+        },
+        {
+          "item": "52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/GROWW/3313690/billionbrains-garage-ventures-ltd/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "RSI left out: the only Dec 22 page still showed the Dec 21 RSI"
+    },
+    "PWL": {
+      "close": 142.73,
+      "day_change_pct": -1.63,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 77.72,
+      "high_52w": 159.43,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/physicswallah-ltd-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 22 page gave reliable averages or RSI"
+    },
+    "INDIGO": {
+      "close": 5473.0,
+      "day_change_pct": -1.3,
+      "sma50": 5311.2,
+      "sma200": 4922.3,
+      "rsi14": 45.3,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 3895.2,
+      "high_52w": 5822.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/INDIGO/1784/interglobe-aviation-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "HDFCBANK": {
+      "close": 865.2,
+      "day_change_pct": -0.37,
+      "sma50": 792.8,
+      "sma200": 772.7,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 669.2,
+      "high_52w": 1006.4,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/hdfc-bank-ltd-share-price/technical-analysis",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 21 close)",
+          "url": "https://trendlyne.com/equity/technical-analysis/HDFCBANK/533/hdfc-bank-ltd/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 22 RSI found"
+    },
+    "SWIGGY": {
+      "close": 206.58,
+      "day_change_pct": -3.01,
+      "sma50": 195.3,
+      "sma200": 250.8,
+      "rsi14": 54.6,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 169.0,
+      "high_52w": 412.2,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/SWIGGY/2755533/swiggy-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "ETERNAL": {
+      "close": 397.65,
+      "day_change_pct": -0.93,
+      "sma50": 360.6,
+      "sma200": 297.6,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 212.6,
+      "high_52w": 414.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close (3:27 PM quote), day %, 50-day, 200-day (as of Dec 21), 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/ETERNAL/589490/eternal-ltd/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "RSI left out: the page still showed the Dec 21 RSI"
+    },
+    "KALYANKJIL": {
+      "close": 701.0,
+      "day_change_pct": 2.43,
+      "sma50": 625.2,
+      "sma200": 509.5,
+      "rsi14": 56.2,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 327.05,
+      "high_52w": 734.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no new company news for Dec 22; recent headlines point to wedding-season demand."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/KALYANKJIL/447071/kalyan-jewellers-india-ltd/",
+          "verified": "YES"
+        },
+        {
+          "item": "close cross-check",
+          "url": "https://www.indmoney.com/stocks/kalyan-jewellers-india-ltd-share-price",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://www.kotakneo.com/news/stocks/kalyan-jewellers-share-price-climbs-towards-52-week-high-as-wedding-jewellery-demand-picks-up/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "ICICIBANK": {
+      "close": 1620.0,
+      "day_change_pct": -0.27,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 1187.6,
+      "high_52w": 1685.1,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/icici-bank-ltd-share-price/technical-analysis",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no fresh page gave reliable averages or RSI"
+    },
+    "LTF": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 229.2,
+      "high_52w": 338.6,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "Dec 21 page only",
+          "url": "https://trendlyne.com/equity/technical-analysis/LTF/777/l-t-finance-ltd/",
+          "verified": "NO"
+        }
+      ]
+    },
+    "HYUNDAI": {
+      "close": 1833.3,
+      "day_change_pct": -1.82,
+      "sma50": 1996.3,
+      "sma200": 1991.9,
+      "rsi14": 29.3,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 1658.0,
+      "high_52w": 2366.8,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/HYUNDAI/2710663/hyundai-motor-india-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "TMPV": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 250.05,
+      "high_52w": 408.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "Dec 21 page only",
+          "url": "https://www.indmoney.com/stocks/tata-motors-passenger-vehicles-ltd-share-price",
+          "verified": "NO"
+        }
+      ]
+    },
+    "TMCV": {
+      "close": 402.7,
+      "day_change_pct": -2.46,
+      "sma50": 421.6,
+      "sma200": 424.94,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 357.05,
+      "high_52w": 509.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/tata-motors-ltd-share-price",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (prior-close indicators)",
+          "url": "https://dhan.co/stocks/tata-motors-commercial-vehicles-ltd-technical-analysis/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 22 RSI found"
+    },
+    "UNIONBANK": {
+      "close": 193.7,
+      "day_change_pct": -0.72,
+      "sma50": 196.41,
+      "sma200": 180.48,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 148.12,
+      "high_52w": 219.72,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/union-bank-of-india-share-price/technical-analysis",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 21 close)",
+          "url": "https://dhan.co/stocks/union-bank-of-india-ltd-technical-analysis/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 22 RSI found"
+    },
+    "SBIN": {
+      "close": 1086.2,
+      "day_change_pct": 0.3,
+      "sma50": 1055.2,
+      "sma200": 1037.6,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 933.9,
+      "high_52w": 1234.7,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://indmoney.com/stocks/state-bank-of-india-share-price/technical-analysis",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 21 close)",
+          "url": "https://trendlyne.com/equity/technical-analysis/SBIN/1193/state-bank-of-india/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 22 RSI found"
+    },
+    "CANBK": {
+      "close": 123.85,
+      "day_change_pct": -0.26,
+      "sma50": 126.9,
+      "sma200": 129.6,
+      "rsi14": 40.6,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 114.63,
+      "high_52w": 162.89,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/CANBK/232/canara-bank/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "HAL": {
+      "close": 5750.0,
+      "day_change_pct": -0.22,
+      "sma50": 5088.8,
+      "sma200": 4612.7,
+      "rsi14": 74.9,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 3479.1,
+      "high_52w": 5965.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/HAL/80502/hindustan-aeronautics-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "MAZDOCK": {
+      "close": 1916.5,
+      "day_change_pct": 0.66,
+      "sma50": 1893.2,
+      "sma200": 2290.1,
+      "rsi14": 52.9,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 1687.5,
+      "high_52w": 2810.0,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/MAZDOCK/305195/mazagon-dock-shipbuilders-ltd/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "COCHINSHIP": {
+      "close": 1083.9,
+      "day_change_pct": -0.51,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 1058.5,
+      "high_52w": 1842.8,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 52-week range",
+          "url": "https://www.indmoney.com/stocks/cochin-shipyard-ltd-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no fresh page gave reliable averages or RSI"
+    },
+    "CIPLA": {
+      "close": 1513.4,
+      "day_change_pct": -0.8,
+      "sma50": 1414.52,
+      "sma200": 1380.45,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 1165.7,
+      "high_52w": 1594.9,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day (indicators as of the Dec 21 close)",
+          "url": "https://dhan.co/stocks/cipla-ltd-technical-analysis/",
+          "verified": "YES"
+        },
+        {
+          "item": "52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/CIPLA/268/cipla-ltd/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "RSI left out: the only Dec 22 page still showed the Dec 21 RSI"
+    },
+    "ASIANPAINT": {
+      "close": 2485.0,
+      "day_change_pct": -2.55,
+      "sma50": 2488.5,
+      "sma200": 2524.4,
+      "rsi14": 40.8,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 2115.0,
+      "high_52w": 2914.5,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline search found no major company news for Dec 22."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://trendlyne.com/equity/technical-analysis/ASIANPAINT/117/asian-paints-ltd/",
+          "verified": "YES"
+        }
+      ]
+    }
+  },
+  "gaps": [
+    "LTF and TMPV: no page gave a Dec 22 close (only Dec 18 or Dec 21 copies), so they were skipped",
+    "INDmoney pages showed 50-day and 200-day averages sitting at the close (for example HDFCBANK 865.73 and 863.09 against Trendlyne's 792.8 and 772.7), so their averages and RSI were not used",
+    "RSI left null for GROWW, ETERNAL, CIPLA and TMCV (their Dec 22 pages still carried the Dec 21 indicators) and for HDFCBANK, ICICIBANK, UNIONBANK, SBIN, PWL and COCHINSHIP (no fresh, reliable RSI found); averages from a Dec 21 close were kept where available, since one session barely moves them",
+    "averages also null for PWL, ICICIBANK and COCHINSHIP (only Dec 18 or older pages)",
+    "ETERNAL close is Trendlyne's 3:27 PM quote; INDIGO uses Trendlyne's 5,473.00 close (Dhan's 3:29 PM quote was 5,480.00)",
+    "next results dates were not shown on any page read, so they are null",
+    "news checked by headline search for the BUY and SELL names; no major negative company news found; no mover over 5%",
+    "Zepto: no sign of an NSE listing in search results (IPO pages only), so it stays unlisted"
+  ]
+}

@@ -2,6 +2,36 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-23 08:33 IST
+
+NSE session of 2026-12-22 (signals for 2026-12-23). Indian stocks fell for a second day as oil stayed high: Nifty 50 -0.38% to 25,465.20, Sensex -0.54% to 82,831.56.
+
+- GROWW (Groww): HOLD (Low), close ₹235.50 (-2.27%), RSI is n/a; RSI left out: the only Dec 22 page still showed the Dec 21 RSI.
+- PWL (PhysicsWallah): HOLD (Low), close ₹142.73 (-1.63%), no moving average yet, so no trend rule can fire; no Dec 22 page gave reliable averages or RSI.
+- INDIGO (IndiGo): BUY (Medium), close ₹5,473.00 (-1.30%), above its averages, RSI 45.3 at or below 70. Pays a yearly dividend.
+- HDFCBANK (HDFC Bank): HOLD (Low), close ₹865.20 (-0.37%), RSI is n/a; no Dec 22 RSI found. Pays a yearly dividend.
+- SWIGGY (Swiggy): HOLD (Medium), close ₹206.58 (-3.01%), trend is mixed.
+- ETERNAL (Zomato): HOLD (Low), close ₹397.65 (-0.93%), RSI is n/a; RSI left out: the page still showed the Dec 21 RSI. ETERNAL is Zomato's listed parent (it also owns Blinkit).
+- KALYANKJIL (Kalyan Jewellers): BUY (High), close ₹701.00 (+2.43%), above its averages, RSI 56.2 at or below 70. Pays a yearly dividend.
+- ICICIBANK (ICICI Bank): HOLD (Low), close ₹1,620.00 (-0.27%), no moving average yet, so no trend rule can fire; no fresh page gave reliable averages or RSI. Pays a yearly dividend.
+- HYUNDAI (Hyundai India): HOLD (Medium), close ₹1,833.30 (-1.82%), downtrend but RSI 29.3 is already oversold. Pays a yearly dividend.
+- TMCV (Tata Motors (commercial vehicles)): HOLD (Low), close ₹402.70 (-2.46%), RSI is n/a; no Dec 22 RSI found.
+- UNIONBANK (Union Bank of India): HOLD (Low), close ₹193.70 (-0.72%), RSI is n/a; no Dec 22 RSI found. Pays a yearly dividend.
+- SBIN (SBI): HOLD (Low), close ₹1,086.20 (+0.30%), RSI is n/a; no Dec 22 RSI found. Pays a yearly dividend.
+- CANBK (Canara Bank): SELL (High), close ₹123.85 (-0.26%), below its averages, RSI 40.6 above 30. Pays a yearly dividend.
+- HAL (HAL): HOLD (Medium), close ₹5,750.00 (-0.22%), uptrend but RSI 74.9 is above 70. Pays a twice-yearly dividend.
+- MAZDOCK (Mazagon Dock): HOLD (Medium), close ₹1,916.50 (+0.66%), trend is mixed. Pays a twice-yearly dividend.
+- COCHINSHIP (Cochin Shipyard): HOLD (Low), close ₹1,083.90 (-0.51%), no moving average yet, so no trend rule can fire; no fresh page gave reliable averages or RSI. Pays a twice-yearly dividend.
+- CIPLA (Cipla): HOLD (Low), close ₹1,513.40 (-0.80%), RSI is n/a; RSI left out: the only Dec 22 page still showed the Dec 21 RSI. Pays a yearly dividend.
+- ASIANPAINT (Asian Paints): SELL (High), close ₹2,485.00 (-2.55%), below its averages, RSI 40.8 above 30. Pays a twice-yearly dividend.
+- Zepto: no signal, not listed yet (IPO filed but on hold), so there are no market numbers to apply the rules to.
+
+Buy/Sell scorecard: picks of 2026-12-21: 1/5 right (20%), net profit -0.55%. Since 2026-12-21 (1 session): 1/5 right (20%), net profit -0.55% compounded. (Equal amount in each pick, BUY held long and SELL held short for one day, before costs.)
+Hit rate: overall 1/7 (14%), BUY 1/5 (20%), HOLD 0/2 (0%). Report: reports/india-picks/2026-12-22.md.
+Gaps: LTF and TMPV: no page gave a Dec 22 close (only Dec 18 or Dec 21 copies), so they were skipped; INDmoney pages showed 50-day and 200-day averages sitting at the close (for example HDFCBANK 865.73 and 863.09 against Trendlyne's 792.8 and 772.7), so their averages and RSI were not used; RSI left null for GROWW, ETERNAL, CIPLA and TMCV (their Dec 22 pages still carried the Dec 21 indicators) and for HDFCBANK, ICICIBANK, UNIONBANK, SBIN, PWL and COCHINSHIP (no fresh, reliable RSI found); averages from a Dec 21 close were kept where available, since one session barely moves them; averages also null for PWL, ICICIBANK and COCHINSHIP (only Dec 18 or older pages); ETERNAL close is Trendlyne's 3:27 PM quote; INDIGO uses Trendlyne's 5,473.00 close (Dhan's 3:29 PM quote was 5,480.00); next results dates were not shown on any page read, so they are null; news checked by headline search for the BUY and SELL names; no major negative company news found; no mover over 5%; Zepto: no sign of an NSE listing in search results (IPO pages only), so it stays unlisted; LTF has no close in the snapshot, so it was skipped; TMPV has no close in the snapshot, so it was skipped.
+
+Rules-based signals for research, not financial advice.
+
 ## Run of 2026-12-22 08:01 IST
 
 NSE session of 2026-12-21 (signals for 2026-12-22). Indian stocks fell on broad selling led by PSU banks and pharma: Nifty 50 -0.65% to 25,562.55, Sensex -0.45% to 83,277.82.
