@@ -23,7 +23,7 @@ US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 13
 
 India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). It holds 20 stocks: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers), ICICIBANK, LTF (L&T Finance), HYUNDAI, TMPV and TMCV (the two Tata Motors listings after the 2025 demerger), UNIONBANK, SBIN, CANBK, HAL, MAZDOCK, COCHINSHIP, CIPLA and ASIANPAINT. Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
 
-Both files have a `dividend_frequency` list of the symbols that pay a regular dividend (monthly, quarterly, twice-yearly or yearly); each gets "Pays a quarterly dividend." (or the matching frequency) on its line. As of Dec 2026 that is 79 of the US names and 15 of the 20 India names.
+Both files have a `dividend_frequency` list of the symbols that pay a regular dividend (monthly, quarterly, twice-yearly, or yearly); each gets "Pays a quarterly dividend." (or the matching frequency) on its line. As of Dec 2026 that is 79 of the US names and 15 of the 20 India names.
 
 Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
 
