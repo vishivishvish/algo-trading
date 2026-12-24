@@ -49,7 +49,7 @@ A scheduled Claude task, "S. SCHED - Daily Check - Stock Picks", runs Monday to 
 For each market:
 
 1. It gathers each ticker's numbers from public web sources and saves them as `data/snapshots/YYYY-MM-DD.json` for the US or `data/india-snapshots/YYYY-MM-DD.json` for India (format below), with a source URL and a YES/NO check for each number. Sources, in order:
-   - **The shell, if allowed.** If stockanalysis.com, dhan.co and trendlyne.com are in the account's allowed domains (Settings > Capabilities), it downloads the pages directly with `curl`: fast, always fresh, no limits.
+   - **The shell, if allowed.** If stockanalysis.com, dhan.co, and trendlyne.com are in the account's allowed domains (Settings > Capabilities), it downloads the pages directly with `curl`: fast, always fresh, no limits.
    - **Otherwise, web search then fetch.** A page can only be fetched without approval if a web search returned its exact address, so it searches for each ticker's page (stockanalysis.com for the US, dhan.co, Trendlyne or INDmoney for India) and fetches what the search returns. Fetches are capped at about 35 to 40 an hour, so a full US run can take a few hours: India is finished and sent first, the US follows.
    - A page whose price is not from the session date is rejected (stored copies are common). A number that can't be found fresh is left empty and listed under "gaps"; it is never guessed. Finviz is not used, since it refuses automated fetches.
    - News is checked for every BUY and SELL and for moves over 5%.
