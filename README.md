@@ -7,11 +7,11 @@ These are rules-based signals for research, not financial advice. Nothing here p
 ## Scorecard
 
 <!-- scorecard:start -->
-_Updated automatically by each daily run. Last update: 2026-12-28 10:06 IST._
+_Updated automatically by each daily run. Last update: 2026-12-28 10:42 IST._
 
 | Market | Last scored picks | Success (last) | Net profit (last) | Since | Sessions | Success (cumulative) | Net profit (cumulative) |
 |---|---|---|---|---|---|---|---|
-| US | 2026-12-18 | 33/80 (41%) | -0.27% | 2026-12-18 | 1 | 33/80 (41%) | -0.27% |
+| US | 2026-12-21 | 23/52 (44%) | -0.36% | 2026-12-18 | 2 | 56/132 (42%) | -0.63% |
 | India | 2026-12-22 | 3/4 (75%) | +0.03% | 2026-12-21 | 2 | 4/9 (44%) | -0.52% |
 
 Only BUY and SELL picks count. Net profit assumes an equal amount in each pick, BUY held long and SELL held short for one day, before costs; the cumulative figure compounds the daily nets.

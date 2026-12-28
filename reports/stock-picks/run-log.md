@@ -2,6 +2,97 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-28 10:42 IST
+
+US session of 2026-12-24 (signals for 2026-12-28). A quiet, shortened Christmas Eve session (closed 1 PM ET; markets shut Dec 25) lifted by a US-China trade truce extension: SPY +0.76%, VOO +0.78%, with the S&P 500 near record highs.
+
+- NVDA (Nvidia): SELL (High), close $141.83 (+0.72%), below its averages, RSI 47.4 above 30. Pays a quarterly dividend.
+- TSLA (Tesla): BUY (High), close $393.52 (-0.13%), above its averages, RSI 55.3 at or below 70.
+- TSM (TSMC): SELL (High), close $348.11 (-0.50%), below its averages, RSI 47.2 above 30. Pays a quarterly dividend.
+- GOOGL (Alphabet): HOLD (Medium), close $292.91 (+1.21%), trend is mixed. Pays a quarterly dividend.
+- META (Meta): BUY (High), close $736.89 (+0.91%), above its averages, RSI 68.6 at or below 70. Pays a quarterly dividend.
+- AAPL (Apple): HOLD (Medium), close $345.67 (+0.95%), trend is mixed. Pays a quarterly dividend.
+- NFLX (Netflix): HOLD (Medium), close $65.59 (+1.30%), trend is mixed.
+- AMZN (Amazon): BUY (High), close $274.21 (+0.35%), above its averages, RSI 63.7 at or below 70.
+- DUOL (Duolingo): HOLD (Low), close $169.00 (+0.12%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- ANT (Anthropic): HOLD (Low), close $157.14 (+2.77%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Note: ANT is Anthropic, the maker of the model writing this, so read that signal with extra care.
+- JPM (JPMorgan Chase): SELL (High), close $311.50 (+0.81%), below its averages, RSI 48.6 above 30. Pays a quarterly dividend.
+- CRM (Salesforce): HOLD (Low), close $156.60 (+1.82%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- HOOD (Robinhood): HOLD (Low), close $76.64 (+1.16%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- TMUS (T-Mobile US): HOLD (Low), close $172.82 (+1.97%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- RDDT (Reddit): HOLD (Medium), close $115.27 (-0.16%), trend is mixed.
+- ACN (Accenture): HOLD (Low), close $225.56 (+0.75%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- AZN (AstraZeneca): HOLD (Low), close $178.47 (+1.02%), RSI is n/a; no Dec 24 RSI found. Pays a twice-yearly dividend.
+- BRK.B (Berkshire Hathaway): BUY (High), close $587.84 (+0.41%), above its averages, RSI 64.2 at or below 70.
+- AMD (AMD): HOLD (Medium), close $481.10 (-1.34%), trend is mixed.
+- UBER (Uber): HOLD (Low), close $61.67 (+0.73%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- SPCX (SpaceX): HOLD (Low), close $155.15 (+0.15%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- WFC (Wells Fargo): SELL (Medium), close $79.84 (+0.54%), below its averages, RSI 52.4 above 30. Pays a quarterly dividend.
+- GS (Goldman Sachs): SELL (High), close $819.19 (+0.44%), below its averages, RSI 48.0 above 30. Pays a quarterly dividend.
+- INTC (Intel): SELL (High), close $57.07 (-1.60%), below its averages, RSI 46.4 above 30.
+- LLY (Eli Lilly): HOLD (Medium), close $1,349.81 (+1.55%), trend is mixed. Pays a quarterly dividend.
+- QBTS (D-Wave Quantum): HOLD (Low), close $9.17 (+2.23%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- PLTR (Palantir): BUY (High), close $208.16 (+0.16%), above its averages, RSI 68.7 at or below 70.
+- SAP (SAP): HOLD (Low), close $205.03 (+1.24%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a yearly dividend.
+- HD (Home Depot): HOLD (Low), close $332.40 (+0.30%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- MS (Morgan Stanley): SELL (High), close $168.66 (+0.56%), below its averages, RSI 47.1 above 30. Pays a quarterly dividend.
+- KO (Coca-Cola): HOLD (Low), close $94.07 (+0.51%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- MCD (McDonald's): HOLD (Low), close $287.03 (+0.77%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- NOW (ServiceNow): SELL (High), close $80.26 (+2.79%), below its averages, RSI 37.3 above 30.
+- ASML (ASML): SELL (High), close $1,344.54 (-1.50%), below its averages, RSI 47.1 above 30. Pays a quarterly dividend.
+- SPY (SPDR S&P 500 ETF): HOLD (Low), close $740.01 (+0.76%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- VOO (Vanguard S&P 500 ETF): HOLD (Low), close $680.68 (+0.78%), no moving average yet, so no trend rule can fire. Pays a quarterly dividend.
+- RY (Royal Bank of Canada): HOLD (Low), close $183.18 (+0.36%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- XOM (ExxonMobil): HOLD (Medium), close $160.16 (+0.62%), trend is mixed. Pays a quarterly dividend.
+- BAC (Bank of America): HOLD (Low), close $47.45 (+1.19%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- C (Citigroup): HOLD (Low), close $112.27 (+0.71%), RSI is n/a; no Dec 24 RSI found. Pays a quarterly dividend.
+- V (Visa): BUY (High), close $447.41 (+1.51%), above its averages, RSI 66.6 at or below 70. Pays a quarterly dividend.
+- MU (Micron): SELL (High), close $760.19 (-1.41%), below its averages, RSI 49.9 above 30. Pays a quarterly dividend.
+- DB (Deutsche Bank): HOLD (Low), close $32.90 (+0.59%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a yearly dividend.
+- SONY (Sony): HOLD (Low), close $26.56 (+0.68%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a twice-yearly dividend.
+- MAR (Marriott): HOLD (Medium), close $403.45 (+1.10%), trend is mixed. Pays a quarterly dividend.
+- PANW (Palo Alto Networks): HOLD (Medium), close $500.95 (+0.88%), uptrend but RSI 72.2 is above 70.
+- MRK (Merck): HOLD (Low), close $138.86 (+0.71%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- LCTU (BlackRock US Carbon Transition Readiness ETF): HOLD (Low), close $79.21 (+0.75%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- ABNB (Airbnb): HOLD (Low), close $184.64 (+0.56%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- MSFT (Microsoft): HOLD (Medium), close $466.63 (+1.40%), trend is mixed.
+- CIFR (Cipher Digital): HOLD (Low), close $6.89 (-0.14%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- KTOS (Kratos Defense): SELL (Medium), close $33.61 (-0.87%), below its averages, RSI 52.1 above 30.
+- AMJB (JPMorgan Alerian MLP Index ETN): HOLD (Low), close $34.17 (+1.58%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- TM (Toyota): HOLD (Low), close $221.43 (-0.28%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a twice-yearly dividend.
+- ORLY (O'Reilly Automotive): HOLD (Low), close $89.68 (+1.16%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- GPRO (GoPro): HOLD (Low), close $0.71 (-2.74%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- PEP (PepsiCo): HOLD (Low), close $141.90 (+1.57%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- PATH (UiPath): SELL (High), close $9.28 (+3.23%), below its averages, RSI 32.6 above 30.
+- TMO (Thermo Fisher): HOLD (Low), close $728.27 (+1.18%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- IVV (iShares Core S&P 500 ETF): HOLD (Low), close $742.88 (+0.78%), no moving average yet, so no trend rule can fire. Pays a quarterly dividend.
+- PG (Procter & Gamble): BUY (High), close $176.49 (+0.78%), above its averages, RSI 63.2 at or below 70. Pays a quarterly dividend.
+- DIS (Walt Disney): BUY (High), close $136.27 (+0.99%), above its averages, RSI 70.0 at or below 70. Pays a twice-yearly dividend.
+- SOXX (iShares Semiconductor ETF): HOLD (Low), close $141.76 (-0.96%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- INTU (Intuit): SELL (High), close $284.41 (+1.94%), below its averages, RSI 48.6 above 30. Pays a quarterly dividend.
+- SNDK (Sandisk): SELL (High), close $87.46 (+0.17%), below its averages, RSI 42.5 above 30.
+- NVO (Novo Nordisk): HOLD (Low), close $39.62 (+0.85%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a twice-yearly dividend.
+- RACE (Ferrari): HOLD (Low), close $416.66 (+0.79%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a yearly dividend.
+- VGT (Vanguard Information Technology ETF): HOLD (Low), close $108.91 (+0.50%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- COIN (Coinbase): HOLD (Low), close $101.69 (+3.52%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- BOTZ (Global X Robotics and AI ETF): HOLD (Low), close $31.89 (+1.82%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- AON (Aon): HOLD (Low), close $328.87 (+1.50%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- SOUN (SoundHound AI): HOLD (Low), close $2.66 (+4.72%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- LYFT (Lyft): HOLD (Low), close $16.21 (+3.91%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- HONA (Honeywell Aerospace): HOLD (Low), close $174.00 (+0.41%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- SNAP (Snap): HOLD (Low), close $5.85 (+0.43%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- UL (Unilever): HOLD (Low), close $65.75 (+0.57%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI. Pays a quarterly dividend.
+- QUBT (Quantum Computing Inc): HOLD (Low), close $5.53 (+0.40%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- CBRS (Cerebras): HOLD (Low), close $131.31 (+0.78%), RSI is n/a; no Dec 24 RSI found.
+- ADBE (Adobe): HOLD (Low), close $209.30 (+2.07%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+- CRWD (CrowdStrike): HOLD (Low), close $259.57 (+0.97%), no moving average yet, so no trend rule can fire; only a price page was fresh, so no averages or RSI.
+
+Buy/Sell scorecard: picks of 2026-12-21: 23/52 right (44%), net profit -0.36%. Since 2026-12-18 (2 sessions): 56/132 right (42%), net profit -0.63% compounded. (Equal amount in each pick, BUY held long and SELL held short for one day, before costs.)
+Hit rate: overall 100/214 (47%), BUY 38/51 (75%), SELL 18/81 (22%), HOLD 44/82 (54%). Report: reports/stock-picks/2026-12-24.md.
+Gaps: 56 tickers had no Dec 24 close on any page reachable without approval (stockanalysis, Trendlyne, INDmoney and Dhan copies were all older), so they were skipped: DELL, WMT, ORCL, SPOT, SNOW, SBUX, BLK, NWG, COST, BCS, BABA, U, XAIX, MA, CSCO, FOXA, QQQ, ARKX, NVS, HSBC, GLW, CART, RKLB, Z, CCJ, FTEC, JNJ, MANU, SHEL, VCX, RGTI, HLT, SHOP, IBM, GM, MSI, ABBV, DASH, CAT, COUR, CMG, JOBY, QCOM, PFE, PYPL, T, PINS, H, BIDU, WDAY, HON, AGLT, ACHR, HPQ, RUN, FIS; no US picks were logged for Dec 22 or Dec 23 (those runs did not finish), so the 'next-day' results scored in this run compare Dec 24 closes with Dec 21 closes; 34 names have a fresh Dec 24 close but only from a price page (INDmoney or Dhan), so they have no averages or RSI and are HOLD (Low); AZN, C and CBRS use 50-day and 200-day averages from the Dec 23 close; 52-week ranges are not shown on stockanalysis statistics pages, so they are null there; CRWD (new to the list): Dec 24 close from INDmoney only, so it is HOLD (Low); it pays no dividend; ETFs and funds show no moving averages or RSI on the pages read, so they are HOLD by default; news: headline searches for the market and the biggest BUY and SELL names (Nvidia, Micron, ServiceNow, Intel, Tesla, Meta, Palantir, Disney, Visa) found no major company-specific negative news; Meta was on its best December run since 2013; DELL has no close in the snapshot, so it was skipped; WMT has no close in the snapshot, so it was skipped; ORCL has no close in the snapshot, so it was skipped; SPOT has no close in the snapshot, so it was skipped; SNOW has no close in the snapshot, so it was skipped; SBUX has no close in the snapshot, so it was skipped; BLK has no close in the snapshot, so it was skipped; NWG has no close in the snapshot, so it was skipped; COST has no close in the snapshot, so it was skipped; BCS has no close in the snapshot, so it was skipped; BABA has no close in the snapshot, so it was skipped; U has no close in the snapshot, so it was skipped; XAIX has no close in the snapshot, so it was skipped; MA has no close in the snapshot, so it was skipped; CSCO has no close in the snapshot, so it was skipped; FOXA has no close in the snapshot, so it was skipped; QQQ has no close in the snapshot, so it was skipped; ARKX has no close in the snapshot, so it was skipped; NVS has no close in the snapshot, so it was skipped; HSBC has no close in the snapshot, so it was skipped; GLW has no close in the snapshot, so it was skipped; CART has no close in the snapshot, so it was skipped; RKLB has no close in the snapshot, so it was skipped; Z has no close in the snapshot, so it was skipped; CCJ has no close in the snapshot, so it was skipped; FTEC has no close in the snapshot, so it was skipped; JNJ has no close in the snapshot, so it was skipped; MANU has no close in the snapshot, so it was skipped; SHEL has no close in the snapshot, so it was skipped; VCX has no close in the snapshot, so it was skipped; RGTI has no close in the snapshot, so it was skipped; HLT has no close in the snapshot, so it was skipped; SHOP has no close in the snapshot, so it was skipped; IBM has no close in the snapshot, so it was skipped; GM has no close in the snapshot, so it was skipped; MSI has no close in the snapshot, so it was skipped; ABBV has no close in the snapshot, so it was skipped; DASH has no close in the snapshot, so it was skipped; CAT has no close in the snapshot, so it was skipped; COUR has no close in the snapshot, so it was skipped; CMG has no close in the snapshot, so it was skipped; JOBY has no close in the snapshot, so it was skipped; QCOM has no close in the snapshot, so it was skipped; PFE has no close in the snapshot, so it was skipped; PYPL has no close in the snapshot, so it was skipped; T has no close in the snapshot, so it was skipped; PINS has no close in the snapshot, so it was skipped; H has no close in the snapshot, so it was skipped; BIDU has no close in the snapshot, so it was skipped; WDAY has no close in the snapshot, so it was skipped; HON has no close in the snapshot, so it was skipped; AGLT has no close in the snapshot, so it was skipped; ACHR has no close in the snapshot, so it was skipped; HPQ has no close in the snapshot, so it was skipped; RUN has no close in the snapshot, so it was skipped; FIS has no close in the snapshot, so it was skipped.
+
+Rules-based signals for research, not financial advice.
+
 ## Run of 2026-12-22 09:44 IST (manual rerun)
 
 US session of 2026-12-21 (signals for 2026-12-22). A modest up day: SPY +0.56%, QQQ +0.19%. Run manually on Dec 22 after the scheduled run's fetches were blocked.

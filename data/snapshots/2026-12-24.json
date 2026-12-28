@@ -1,0 +1,2883 @@
+{
+  "session_date": "2026-12-24",
+  "next_session_date": "2026-12-28",
+  "market_note": "A quiet, shortened Christmas Eve session (closed 1 PM ET; markets shut Dec 25) lifted by a US-China trade truce extension: SPY +0.76%, VOO +0.78%, with the S&P 500 near record highs.",
+  "tickers": {
+    "NVDA": {
+      "close": 141.83,
+      "day_change_pct": 0.72,
+      "sma50": 167.21,
+      "sma200": 198.07,
+      "rsi14": 47.39,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Headline: President says he will sign a chip export bill as Nvidia gains (kalkine.com)."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://kalkine.com/news/general-news/president-says-he-will-sign-chip-export-bill-as-nvidia-nasdaqnvda-gains-and-broadcom-nasdaqavgo-slips",
+          "verified": "YES"
+        }
+      ]
+    },
+    "TSLA": {
+      "close": 393.52,
+      "day_change_pct": -0.13,
+      "sma50": 382.97,
+      "sma200": 378.92,
+      "rsi14": 55.27,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-27",
+      "earnings_in_trading_days": 21,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/tsla/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "TSM": {
+      "close": 348.11,
+      "day_change_pct": -0.5,
+      "sma50": 376.0,
+      "sma200": 401.92,
+      "rsi14": 47.24,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-14",
+      "earnings_in_trading_days": 13,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "GOOGL": {
+      "close": 292.91,
+      "day_change_pct": 1.21,
+      "sma50": 292.62,
+      "sma200": 333.9,
+      "rsi14": 55.96,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-03",
+      "earnings_in_trading_days": 26,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/googl/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "META": {
+      "close": 736.89,
+      "day_change_pct": 0.91,
+      "sma50": 648.9,
+      "sma200": 629.67,
+      "rsi14": 68.64,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-27",
+      "earnings_in_trading_days": 21,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [
+        "Rose about 12% in seven sessions into Christmas (financefeeds.com headline); best December since 2013 (247wallst.com headline)."
+      ],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/meta/statistics/",
+          "verified": "YES"
+        },
+        {
+          "item": "news",
+          "url": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "AAPL": {
+      "close": 345.67,
+      "day_change_pct": 0.95,
+      "sma50": 345.69,
+      "sma200": 312.31,
+      "rsi14": 53.05,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-28",
+      "earnings_in_trading_days": 22,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/aapl/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "DELL": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "NFLX": {
+      "close": 65.59,
+      "day_change_pct": 1.3,
+      "sma50": 62.39,
+      "sma200": 76.97,
+      "rsi14": 64.21,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-21",
+      "earnings_in_trading_days": 17,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/nflx/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "WMT": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "AMZN": {
+      "close": 274.21,
+      "day_change_pct": 0.35,
+      "sma50": 257.7,
+      "sma200": 250.89,
+      "rsi14": 63.69,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-04",
+      "earnings_in_trading_days": 27,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/amzn/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "DUOL": {
+      "close": 169.0,
+      "day_change_pct": 0.12,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 87.89,
+      "high_52w": 192.92,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/duolingo-inc-share-price-duol",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "ORCL": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "SPOT": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "ANT": {
+      "close": 157.14,
+      "day_change_pct": 2.77,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/anthropic-pbc-share-price-ant",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "JPM": {
+      "close": 311.5,
+      "day_change_pct": 0.81,
+      "sma50": 324.47,
+      "sma200": 326.09,
+      "rsi14": 48.63,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-14",
+      "earnings_in_trading_days": 13,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/jpm/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "SNOW": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CRM": {
+      "close": 156.6,
+      "day_change_pct": 1.82,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 269.11,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/CRM-salesforce-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "HOOD": {
+      "close": 76.64,
+      "day_change_pct": 1.16,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 61.26,
+      "high_52w": 126.74,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/hood/robinhood-markets-inc-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "TMUS": {
+      "close": 172.82,
+      "day_change_pct": 1.97,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 143.75,
+      "high_52w": 224.75,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/t-mobile-us-inc-share-price-tmus",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "RDDT": {
+      "close": 115.27,
+      "day_change_pct": -0.16,
+      "sma50": 108.53,
+      "sma200": 146.79,
+      "rsi14": 67.22,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-04",
+      "earnings_in_trading_days": 27,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/rddt/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "ACN": {
+      "close": 225.56,
+      "day_change_pct": 0.75,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 291.09,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/ACN-accenture-plc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "AZN": {
+      "close": 178.47,
+      "day_change_pct": 1.02,
+      "sma50": 179.29,
+      "sma200": 177.77,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 153.41,
+      "high_52w": 212.71,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/astrazeneca-plc-share-price-azn",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 23 close)",
+          "url": "https://stockanalysis.com/stocks/azn/statistics/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 24 RSI found"
+    },
+    "SBUX": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "BRK.B": {
+      "close": 587.84,
+      "day_change_pct": 0.41,
+      "sma50": 566.53,
+      "sma200": 511.4,
+      "rsi14": 64.18,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/brk.b/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "AMD": {
+      "close": 481.1,
+      "day_change_pct": -1.34,
+      "sma50": 485.44,
+      "sma200": 458.08,
+      "rsi14": 51.97,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-02",
+      "earnings_in_trading_days": 25,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/amd/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "BLK": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "NWG": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "UBER": {
+      "close": 61.67,
+      "day_change_pct": 0.73,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 88.24,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/UBER-uber-technologies-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "SPCX": {
+      "close": 155.15,
+      "day_change_pct": 0.15,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 104.83,
+      "high_52w": 225.64,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/space-exploration-technologies-corp-share-price-spcx",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "COST": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "WFC": {
+      "close": 79.84,
+      "day_change_pct": 0.54,
+      "sma50": 81.48,
+      "sma200": 82.45,
+      "rsi14": 52.38,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-14",
+      "earnings_in_trading_days": 13,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/wfc/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "GS": {
+      "close": 819.19,
+      "day_change_pct": 0.44,
+      "sma50": 855.15,
+      "sma200": 944.97,
+      "rsi14": 48.04,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-19",
+      "earnings_in_trading_days": 15,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/gs/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "BCS": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "BABA": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "INTC": {
+      "close": 57.07,
+      "day_change_pct": -1.6,
+      "sma50": 64.89,
+      "sma200": 88.81,
+      "rsi14": 46.44,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-21",
+      "earnings_in_trading_days": 17,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/intc/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "U": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "LLY": {
+      "close": 1349.81,
+      "day_change_pct": 1.55,
+      "sma50": 1362.35,
+      "sma200": 1158.05,
+      "rsi14": 48.11,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-03",
+      "earnings_in_trading_days": 26,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/lly/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "QBTS": {
+      "close": 9.17,
+      "day_change_pct": 2.23,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 32.16,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/QBTS-d-wave-quantum-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "XAIX": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "PLTR": {
+      "close": 208.16,
+      "day_change_pct": 0.16,
+      "sma50": 180.6,
+      "sma200": 158.9,
+      "rsi14": 68.7,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 106.37,
+      "high_52w": 212.94,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://us.trendlyne.com/us/equity/technical-analysis/PLTR/1404508/palantir-technologies-inc-ordinary-shares-class-a/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "SAP": {
+      "close": 205.03,
+      "day_change_pct": 1.24,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 144.97,
+      "high_52w": 255.9,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/sap-se-share-price-sap",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "HD": {
+      "close": 332.4,
+      "day_change_pct": 0.3,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 277.15,
+      "high_52w": 397.63,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/hd/home-depot-inc-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "MA": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "MS": {
+      "close": 168.66,
+      "day_change_pct": 0.56,
+      "sma50": 176.69,
+      "sma200": 194.19,
+      "rsi14": 47.09,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-14",
+      "earnings_in_trading_days": 13,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/ms/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "CSCO": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "FOXA": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "KO": {
+      "close": 94.07,
+      "day_change_pct": 0.51,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 67.27,
+      "high_52w": 100.56,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/coca-cola-company-the-share-price-ko",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "QQQ": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "ARKX": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "MCD": {
+      "close": 287.03,
+      "day_change_pct": 0.77,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 229.2,
+      "high_52w": 341.75,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/mcd/mcdonald-s-corp-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "NOW": {
+      "close": 80.26,
+      "day_change_pct": 2.79,
+      "sma50": 103.1,
+      "sma200": 110.34,
+      "rsi14": 37.34,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-27",
+      "earnings_in_trading_days": 21,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/now/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "NVS": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "ASML": {
+      "close": 1344.54,
+      "day_change_pct": -1.5,
+      "sma50": 1438.66,
+      "sma200": 1591.43,
+      "rsi14": 47.15,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-27",
+      "earnings_in_trading_days": 21,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/asml/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "HSBC": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "GLW": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CART": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "RKLB": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "SPY": {
+      "close": 740.01,
+      "day_change_pct": 0.76,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 781.62,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-etf/SPY-state-street-spdr-s-p-500-etf-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "VOO": {
+      "close": 680.68,
+      "day_change_pct": 0.78,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 578.46,
+      "high_52w": 718.47,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/etf/voo/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "RY": {
+      "close": 183.18,
+      "day_change_pct": 0.36,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 218.57,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/RY-royal-bank-of-canada-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "XOM": {
+      "close": 160.16,
+      "day_change_pct": 0.62,
+      "sma50": 166.05,
+      "sma200": 157.69,
+      "rsi14": 51.98,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-29",
+      "earnings_in_trading_days": 23,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/xom/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "BAC": {
+      "close": 47.45,
+      "day_change_pct": 1.19,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 43.55,
+      "high_52w": 65.23,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/bac/bank-of-america-corp-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "C": {
+      "close": 112.27,
+      "day_change_pct": 0.71,
+      "sma50": 117.56,
+      "sma200": 126.83,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 102.01,
+      "high_52w": 147.96,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/citigroup-inc-share-price-c",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 23 close)",
+          "url": "https://stockanalysis.com/stocks/c/statistics/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 24 RSI found"
+    },
+    "V": {
+      "close": 447.41,
+      "day_change_pct": 1.51,
+      "sma50": 421.1,
+      "sma200": 361.86,
+      "rsi14": 66.59,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-28",
+      "earnings_in_trading_days": 22,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/v/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "Z": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CCJ": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "FTEC": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "JNJ": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "MU": {
+      "close": 760.19,
+      "day_change_pct": -1.41,
+      "sma50": 776.24,
+      "sma200": 810.04,
+      "rsi14": 49.93,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/mu/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "DB": {
+      "close": 32.9,
+      "day_change_pct": 0.59,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 41.62,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/DB-deutsche-bank-ag-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "SONY": {
+      "close": 26.56,
+      "day_change_pct": 0.68,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 19.32,
+      "high_52w": 28.65,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/sony-corporation-share-price-sony",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "MAR": {
+      "close": 403.45,
+      "day_change_pct": 1.1,
+      "sma50": 411.27,
+      "sma200": 371.86,
+      "rsi14": 44.33,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-09",
+      "earnings_in_trading_days": 30,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/mar/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "PANW": {
+      "close": 500.95,
+      "day_change_pct": 0.88,
+      "sma50": 389.76,
+      "sma200": 313.73,
+      "rsi14": 72.24,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/panw/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "MRK": {
+      "close": 138.86,
+      "day_change_pct": 0.71,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 104.43,
+      "high_52w": 156.92,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/merck-co-inc-share-price-mrk",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "LCTU": {
+      "close": 79.21,
+      "day_change_pct": 0.75,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 67.95,
+      "high_52w": 83.8,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/etfs/lctu",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "ABNB": {
+      "close": 184.64,
+      "day_change_pct": 0.56,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 197.87,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/ABNB-airbnb-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "MANU": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "MSFT": {
+      "close": 466.63,
+      "day_change_pct": 1.4,
+      "sma50": 495.66,
+      "sma200": 450.47,
+      "rsi14": 49.72,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-27",
+      "earnings_in_trading_days": 21,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/msft/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "SHEL": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CIFR": {
+      "close": 6.89,
+      "day_change_pct": -0.14,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 4.89,
+      "high_52w": 30.14,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/cipher-mining-inc-share-price-cifr",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "VCX": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "RGTI": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "HLT": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "KTOS": {
+      "close": 33.61,
+      "day_change_pct": -0.87,
+      "sma50": 34.55,
+      "sma200": 51.59,
+      "rsi14": 52.12,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/ktos/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "AMJB": {
+      "close": 34.17,
+      "day_change_pct": 1.58,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 29.68,
+      "high_52w": 38.55,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/etfs/amjb",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "SHOP": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "TM": {
+      "close": 221.43,
+      "day_change_pct": -0.28,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 166.1,
+      "high_52w": 248.9,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/toyota-motor-corporation-share-price-tm",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "IBM": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "ORLY": {
+      "close": 89.68,
+      "day_change_pct": 1.16,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 82.59,
+      "high_52w": 102.11,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/oreilly-automotive-inc-share-price-orly",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "GM": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "MSI": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "ABBV": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "DASH": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CAT": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "COUR": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CMG": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "GPRO": {
+      "close": 0.71,
+      "day_change_pct": -2.74,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 0.45,
+      "high_52w": 2.05,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/gopro-inc-share-price-gpro",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "JOBY": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "QCOM": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "PEP": {
+      "close": 141.9,
+      "day_change_pct": 1.57,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 171.48,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/PEP-pepsico-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "PATH": {
+      "close": 9.28,
+      "day_change_pct": 3.23,
+      "sma50": 11.9,
+      "sma200": 12.2,
+      "rsi14": 32.6,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 8.83,
+      "high_52w": 18.83,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, 52-week range",
+          "url": "https://us.trendlyne.com/us/equity/technical-analysis/PATH/1404460/uipath-inc-ordinary-shares-class-a/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "PFE": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "TMO": {
+      "close": 728.27,
+      "day_change_pct": 1.18,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 435.27,
+      "high_52w": 728.27,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/tmo/thermo-fisher-scientific-inc-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "PYPL": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "IVV": {
+      "close": 742.88,
+      "day_change_pct": 0.78,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 632.14,
+      "high_52w": 785.03,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/etf/ivv/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "PG": {
+      "close": 176.49,
+      "day_change_pct": 0.78,
+      "sma50": 168.69,
+      "sma200": 151.89,
+      "rsi14": 63.21,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-22",
+      "earnings_in_trading_days": 18,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/pg/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "DIS": {
+      "close": 136.27,
+      "day_change_pct": 0.99,
+      "sma50": 121.81,
+      "sma200": 106.95,
+      "rsi14": 69.98,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-02-01",
+      "earnings_in_trading_days": 24,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/dis/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "SOXX": {
+      "close": 141.76,
+      "day_change_pct": -0.96,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 100.37,
+      "high_52w": 218.65,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/etf/soxx/blackrock-institutional-trust-company-n-a-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "T": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "INTU": {
+      "close": 284.41,
+      "day_change_pct": 1.94,
+      "sma50": 307.74,
+      "sma200": 331.12,
+      "rsi14": 48.62,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI",
+          "url": "https://stockanalysis.com/stocks/intu/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "PINS": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "SNDK": {
+      "close": 87.46,
+      "day_change_pct": 0.17,
+      "sma50": 113.37,
+      "sma200": 162.22,
+      "rsi14": 42.55,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": "2027-01-28",
+      "earnings_in_trading_days": 22,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close, day %, 50-day, 200-day, RSI, next earnings",
+          "url": "https://stockanalysis.com/stocks/sndk/statistics/",
+          "verified": "YES"
+        }
+      ]
+    },
+    "NVO": {
+      "close": 39.62,
+      "day_change_pct": 0.85,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 35.12,
+      "high_52w": 64.16,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/novo-nordisk-as-share-price-nvo",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "RACE": {
+      "close": 416.66,
+      "day_change_pct": 0.79,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 312.51,
+      "high_52w": 437.15,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/ferrari-nv-share-price-race",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "VGT": {
+      "close": 108.91,
+      "day_change_pct": 0.5,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 83.09,
+      "high_52w": 130.66,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/etf/vgt/vanguard-group-inc-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "H": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "COIN": {
+      "close": 101.69,
+      "day_change_pct": 3.52,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 263.07,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/COIN-coinbase-global-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "BIDU": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "WDAY": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "BOTZ": {
+      "close": 31.89,
+      "day_change_pct": 1.82,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 27.21,
+      "high_52w": 41.71,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/etf/botz/global-x-funds-share-price",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "HON": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "AON": {
+      "close": 328.87,
+      "day_change_pct": 1.5,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 382.34,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/AON-aon-plc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "SOUN": {
+      "close": 2.66,
+      "day_change_pct": 4.72,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 2.24,
+      "high_52w": 12.31,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/soundhound-ai-inc-share-price-soun",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "LYFT": {
+      "close": 16.21,
+      "day_change_pct": 3.91,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 20.15,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/LYFT-lyft-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "HONA": {
+      "close": 174.0,
+      "day_change_pct": 0.41,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/honeywell-aerospace-inc-common-stock-share-price-hona",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "SNAP": {
+      "close": 5.85,
+      "day_change_pct": 0.43,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 9.07,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/SNAP-snap-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "UL": {
+      "close": 65.75,
+      "day_change_pct": 0.57,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 54.75,
+      "high_52w": 74.98,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/unilever-plc-share-price-ul",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "AGLT": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "QUBT": {
+      "close": 5.53,
+      "day_change_pct": 0.4,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": 14.45,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://dhan.co/us-stocks/QUBT-quantum-computing-inc-share-price/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "ACHR": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CBRS": {
+      "close": 131.31,
+      "day_change_pct": 0.78,
+      "sma50": 108.97,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/cerebras-systems-inc-share-price-cbrs",
+          "verified": "YES"
+        },
+        {
+          "item": "50-day, 200-day (as of the Dec 23 close)",
+          "url": "https://stockanalysis.com/stocks/cbrs/statistics/",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "no Dec 24 RSI found"
+    },
+    "ADBE": {
+      "close": 209.3,
+      "day_change_pct": 2.07,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 190.12,
+      "high_52w": 356.68,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/adobe-systems-inc-share-price-adbe",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    },
+    "HPQ": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "RUN": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "FIS": {
+      "close": null,
+      "day_change_pct": null,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": null,
+      "high_52w": null,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": []
+    },
+    "CRWD": {
+      "close": 259.57,
+      "day_change_pct": 0.97,
+      "sma50": null,
+      "sma200": null,
+      "rsi14": null,
+      "closes": [],
+      "ipo_price": null,
+      "low_52w": 85.68,
+      "high_52w": 286.99,
+      "next_earnings": null,
+      "earnings_in_trading_days": null,
+      "major_negative_news": false,
+      "news_cuts_other_way": false,
+      "news": [],
+      "sources": [
+        {
+          "item": "close (Dec 24 close), day %, 52-week range",
+          "url": "https://www.indmoney.com/us-stocks/crowdstrike-holdings-inc-share-price-crwd",
+          "verified": "YES"
+        }
+      ],
+      "reason_note": "only a price page was fresh, so no averages or RSI"
+    }
+  },
+  "gaps": [
+    "56 tickers had no Dec 24 close on any page reachable without approval (stockanalysis, Trendlyne, INDmoney and Dhan copies were all older), so they were skipped: DELL, WMT, ORCL, SPOT, SNOW, SBUX, BLK, NWG, COST, BCS, BABA, U, XAIX, MA, CSCO, FOXA, QQQ, ARKX, NVS, HSBC, GLW, CART, RKLB, Z, CCJ, FTEC, JNJ, MANU, SHEL, VCX, RGTI, HLT, SHOP, IBM, GM, MSI, ABBV, DASH, CAT, COUR, CMG, JOBY, QCOM, PFE, PYPL, T, PINS, H, BIDU, WDAY, HON, AGLT, ACHR, HPQ, RUN, FIS",
+    "no US picks were logged for Dec 22 or Dec 23 (those runs did not finish), so the 'next-day' results scored in this run compare Dec 24 closes with Dec 21 closes",
+    "34 names have a fresh Dec 24 close but only from a price page (INDmoney or Dhan), so they have no averages or RSI and are HOLD (Low); AZN, C and CBRS use 50-day and 200-day averages from the Dec 23 close",
+    "52-week ranges are not shown on stockanalysis statistics pages, so they are null there",
+    "CRWD (new to the list): Dec 24 close from INDmoney only, so it is HOLD (Low); it pays no dividend",
+    "ETFs and funds show no moving averages or RSI on the pages read, so they are HOLD by default",
+    "news: headline searches for the market and the biggest BUY and SELL names (Nvidia, Micron, ServiceNow, Intel, Tesla, Meta, Palantir, Disney, Visa) found no major company-specific negative news; Meta was on its best December run since 2013"
+  ]
+}
