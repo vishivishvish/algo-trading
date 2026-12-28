@@ -2,6 +2,34 @@
 
 Every run's message to Vish, newest first.
 
+## Run of 2026-12-28 10:06 IST
+
+NSE session of 2026-12-24 (signals for 2026-12-28). Indian stocks fell about 1% before the Christmas break as oil and Fed worries weighed: Nifty 50 -0.96%, Sensex -786 points to about 82,179 (NSE shut Dec 25).
+
+- GROWW (Groww): BUY (High), close ₹239.82 (-1.18%), above its averages, RSI 59.2 at or below 70.
+- INDIGO (IndiGo): HOLD (Medium), close ₹5,300.00 (-2.08%), trend is mixed. Pays a yearly dividend.
+- HDFCBANK (HDFC Bank): BUY (High), close ₹859.80 (n/a), above its averages, RSI 56.1 at or below 70; Dec 24 day change not shown. Pays a yearly dividend.
+- SWIGGY (Swiggy): HOLD (Medium), close ₹205.93 (-0.37%), trend is mixed.
+- ETERNAL (Zomato): BUY (High), close ₹407.15 (-0.82%), above its averages, RSI 62.9 at or below 70. ETERNAL is Zomato's listed parent (it also owns Blinkit).
+- KALYANKJIL (Kalyan Jewellers): BUY (High), close ₹717.30 (+0.20%), above its averages, RSI 59.5 at or below 70. Pays a yearly dividend.
+- ICICIBANK (ICICI Bank): BUY (High), close ₹1,630.00 (-0.13%), above its averages, RSI 52.5 at or below 70. Pays a yearly dividend.
+- TMPV (Tata Motors Passenger Vehicles): SELL (High), close ₹249.75 (-1.28%), below its averages, RSI 38.5 above 30. Pays a yearly dividend.
+- TMCV (Tata Motors (commercial vehicles)): SELL (High), close ₹401.10 (-1.61%), below its averages, RSI 40.6 above 30.
+- SBIN (SBI): BUY (Medium), close ₹1,092.00 (+0.02%), above its averages, RSI 48.3 at or below 70. Pays a yearly dividend.
+- CANBK (Canara Bank): SELL (High), close ₹123.74 (-0.21%), below its averages, RSI 40.5 above 30. Pays a yearly dividend.
+- HAL (HAL): BUY (High), close ₹5,678.00 (-0.86%), above its averages, RSI 68.6 at or below 70. Pays a twice-yearly dividend.
+- MAZDOCK (Mazagon Dock): HOLD (Low), close ₹1,873.30 (-1.20%), RSI is n/a; RSI left out: the page's indicators were from Dec 23. Pays a twice-yearly dividend.
+- COCHINSHIP (Cochin Shipyard): SELL (High), close ₹1,065.00 (-1.39%), below its averages, RSI 30.1 above 30. Pays a twice-yearly dividend.
+- CIPLA (Cipla): BUY (High), close ₹1,536.60 (-1.78%), above its averages, RSI 58.9 at or below 70. Pays a yearly dividend.
+- ASIANPAINT (Asian Paints): SELL (High), close ₹2,470.00 (-1.79%), below its averages, RSI 40.3 above 30. Pays a twice-yearly dividend.
+- Zepto: no signal, not listed yet (IPO filed but on hold), so there are no market numbers to apply the rules to.
+
+Buy/Sell scorecard: picks of 2026-12-22: 3/4 right (75%), net profit +0.03%. Since 2026-12-21 (2 sessions): 4/9 right (44%), net profit -0.52% compounded. (Equal amount in each pick, BUY held long and SELL held short for one day, before costs.)
+Hit rate: overall 9/21 (43%), BUY 2/7 (29%), SELL 2/2 (100%), HOLD 5/12 (42%). Report: reports/india-picks/2026-12-24.md.
+Gaps: PWL, LTF, HYUNDAI and UNIONBANK: no page gave a Dec 24 close (only Dec 23 or older copies), so they were skipped; no picks were logged for the Dec 23 session (no run that day), so the 'next-day' results scored in this run compare Dec 24 closes with Dec 22 closes; HDFCBANK: Dec 24 close derived from the Dec 28 pre-open quote (860.00, +0.20), so its Dec 24 day change is null; MAZDOCK: page indicators were from Dec 23, so RSI is null; ICICIBANK 52-week range not shown on the Dhan page; next results dates were not shown on any page read, so they are null; news was checked only through the market wrap this run, not name by name; no mover over 5%; Zepto: no sign of an NSE listing, so it stays unlisted; PWL has no close in the snapshot, so it was skipped; LTF has no close in the snapshot, so it was skipped; HYUNDAI has no close in the snapshot, so it was skipped; UNIONBANK has no close in the snapshot, so it was skipped.
+
+Rules-based signals for research, not financial advice.
+
 ## Run of 2026-12-23 08:33 IST
 
 NSE session of 2026-12-22 (signals for 2026-12-23). Indian stocks fell for a second day as oil stayed high: Nifty 50 -0.38% to 25,465.20, Sensex -0.54% to 82,831.56.

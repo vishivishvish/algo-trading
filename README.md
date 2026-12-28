@@ -7,19 +7,19 @@ These are rules-based signals for research, not financial advice. Nothing here p
 ## Scorecard
 
 <!-- scorecard:start -->
-_Updated automatically by each daily run. Last update: 2026-12-23 08:33 IST._
+_Updated automatically by each daily run. Last update: 2026-12-28 10:06 IST._
 
 | Market | Last scored picks | Success (last) | Net profit (last) | Since | Sessions | Success (cumulative) | Net profit (cumulative) |
 |---|---|---|---|---|---|---|---|
 | US | 2026-12-18 | 33/80 (41%) | -0.27% | 2026-12-18 | 1 | 33/80 (41%) | -0.27% |
-| India | 2026-12-21 | 1/5 (20%) | -0.55% | 2026-12-21 | 1 | 1/5 (20%) | -0.55% |
+| India | 2026-12-22 | 3/4 (75%) | +0.03% | 2026-12-21 | 2 | 4/9 (44%) | -0.52% |
 
 Only BUY and SELL picks count. Net profit assumes an equal amount in each pick, BUY held long and SELL held short for one day, before costs; the cumulative figure compounds the daily nets.
 <!-- scorecard:end -->
 
 ## The watchlist
 
-US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 135 stocks, ADRs, and ETFs, from NVDA to FIS.
+US: edit [`config/stock_picks.yaml`](config/stock_picks.yaml). It holds about 136 stocks, ADRs, and ETFs, from NVDA to CRWD (CrowdStrike, added on 2026-12-28).
 
 India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, prices in rupees). It holds 20 stocks: GROWW, PWL (PhysicsWallah), INDIGO, HDFCBANK, SWIGGY, ETERNAL (Zomato), KALYANKJIL (Kalyan Jewellers), ICICIBANK, LTF (L&T Finance), HYUNDAI, TMPV and TMCV (the two Tata Motors listings after the 2025 demerger), UNIONBANK, SBIN, CANBK, HAL, MAZDOCK, COCHINSHIP, CIPLA and ASIANPAINT. Zepto is under `not_listed`: it gets a line in the message but no signal until it lists.
 
