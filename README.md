@@ -25,7 +25,7 @@ India: edit [`config/india_picks.yaml`](config/india_picks.yaml) (NSE symbols, p
 
 Both files have a `dividend_frequency` list of the symbols that pay a regular dividend (monthly, quarterly, twice-yearly or yearly); each gets "Pays a quarterly dividend." (or the matching frequency) on its line. As of Dec 2026 that is 79 of the US names and 15 of the 20 India names.
 
-Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log and hit rate.
+Each file maps every symbol to its company name (for example `GROWW: Groww`), and the name is shown next to the symbol in messages and reports. Both lists use exactly the same rules. Each market keeps its own reports, picks log, and hit rate.
 
 ## The rules
 
