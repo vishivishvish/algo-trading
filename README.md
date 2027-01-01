@@ -63,7 +63,7 @@ For each market:
    ```
 
 3. The script writes the day's report to `reports/stock-picks/YYYY-MM-DD.md` (India: `reports/india-picks/`), adds one row per ticker to that folder's `picks-log.csv`, fills in the previous session's next-day moves, puts the chat message at the top of that folder's `run-log.md`, and refreshes the Scorecard table at the top of this README. It prints the same message, which starts with the Buy/Sell scorecard.
-4. The task commits and pushes, then sends the messages: the scorecard first, then a short US summary (BUY, SELL and HOLD lists, with dividend payers marked "(div)"), then the India message.
+4. The task commits and pushes, then sends the messages: the scorecard first, then a short US summary (BUY, SELL, and HOLD lists, with dividend payers marked "(div)"), then the India message.
 
 Add `--dry-run` to print the message without writing anything.
 
